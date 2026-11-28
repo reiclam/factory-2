@@ -9,13 +9,13 @@ function helped(a,e){try{var p={site:'inter-school-cost',action_type:a};for(var 
 <header><a class="logo" href="../index.html">AIインター校の総額室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">始め方の順番</a><a href="../guide2/index.html">続け方と見直し</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
 <h1>インターナショナルスクールの費用の総額計算</h1>
 <p>始め方に近いボタンを押すと、必要な項目の合計が切り替わります。価格は相場の目安（出典なし・要確認）です。</p>
-<div class="answer"><div>まず答え（授業料中心の最小の場合）</div><div class="big" id="total">総額の目安 500,000円</div><div id="detail">入学金 300,000円 ＋ 施設・設備費（1年分） 200,000円</div><div id="snote" style="margin-top:8px">バスや課外を使わない構成</div></div>
+<div class="answer"><div>まず答え（授業料中心の最小の場合）</div><div class="big" id="total">総額の目安 2,300,000円</div><div id="detail">入学金 300,000円 ＋ 年間授業料 1,800,000円 ＋ 施設・設備費（1年分） 200,000円</div><div id="snote" style="margin-top:8px">バスや課外を使わない構成</div></div>
 <p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
-<div id="scns"><button class="scn" data-tags="min" data-note="バスや課外を使わない構成">授業料中心の最小</button><button class="scn" data-tags="std" data-note="施設費まで含む標準">標準の通学構成</button><button class="scn" data-tags="full" data-note="バス・給食・課外まで含む">全部使う構成</button></div>
+<div id="scns"><button class="scn" data-tags="min" data-note="バスや課外を使わない構成">授業料中心の最小</button><button class="scn" data-tags="std" data-note="バス・給食まで含む標準">標準の通学構成</button><button class="scn" data-tags="full" data-note="バス・給食・課外まで含む">全部使う構成</button></div>
 <h2>内訳の単価（目安）</h2>
 <table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>入学金</td><td>300,000円</td><td>入学時に一度払う費用</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>年間授業料</td><td>1,800,000円</td><td>学年で上がっていく中心費用</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>施設・設備費（1年分）</td><td>200,000円</td><td>毎年かかる固定費</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>スクールバス・給食費（1年分）</td><td>240,000円</td><td>利用する場合の費用</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>課外活動・教材費（1年分）</td><td>120,000円</td><td>選択プログラム分</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
 <p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
-<script>var ITEMS=[{"name": "入学金", "price": 300000, "tags": ["min", "std", "full"]}, {"name": "年間授業料", "price": 1800000, "tags": ["std", "full"]}, {"name": "施設・設備費（1年分）", "price": 200000, "tags": ["min", "std", "full"]}, {"name": "スクールバス・給食費（1年分）", "price": 240000, "tags": ["full"]}, {"name": "課外活動・教材費（1年分）", "price": 120000, "tags": ["full"]}];
+<script>var ITEMS=[{"name": "入学金", "price": 300000, "tags": ["min", "std", "full"]}, {"name": "年間授業料", "price": 1800000, "tags": ["min", "std", "full"]}, {"name": "施設・設備費（1年分）", "price": 200000, "tags": ["min", "std", "full"]}, {"name": "スクールバス・給食費（1年分）", "price": 240000, "tags": ["std", "full"]}, {"name": "課外活動・教材費（1年分）", "price": 120000, "tags": ["full"]}];
 function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
 var total=sel.reduce(function(s,i){return s+i.price},0);
 document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';

@@ -9,13 +9,13 @@ function helped(a,e){try{var p={site:'fp-cost',action_type:a};for(var k in e)p[k
 <header><a class="logo" href="../index.html">AIファイナンシャルプランナーの相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">級の選び方</a><a href="../guide2/index.html">講座の選び方</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
 <h1>FP取得の総額計算</h1>
 <p>級ごとに必要な教材と講座の総額を比べます。価格は相場の目安（出典なし・要確認）です。</p>
-<div class="answer"><div>まず答え（3級を独学で取るの場合）</div><div class="big" id="total">総額の目安 9,000円</div><div id="detail">市販テキストと問題集（3級向け） 5,200円 ＋ 過去問と計算ドリルの追加分 3,800円</div><div id="snote" style="margin-top:8px">まず小さく始める構成です。足りないものは後から足せます。</div></div>
+<div class="answer"><div>まず答え（3級を独学で取るの場合）</div><div class="big" id="total">総額の目安 9,000円</div><div id="detail">市販テキストと問題集（3級向け） 5,200円 ＋ 過去問と計算ドリルの追加分 3,800円</div><div id="snote" style="margin-top:8px">3級の市販教材だけで進める構成です。講座代はかかりません。</div></div>
 <p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
-<div id="scns"><button class="scn" data-tags="g1" data-note="まず小さく始める構成です。足りないものは後から足せます。">3級を独学で取る</button><button class="scn" data-tags="g1,g2" data-note="標準的な構成です。多くの人がこのあたりで落ち着きます。">2級を通信で取る</button><button class="scn" data-tags="g1,g2,g3" data-note="本格的に取り組む人向けの構成です。本当に必要か確認してから選んでください。">2級を通学で取る</button></div>
+<div id="scns"><button class="scn" data-tags="a" data-note="3級の市販教材だけで進める構成です。講座代はかかりません。">3級を独学で取る</button><button class="scn" data-tags="b" data-note="通信講座だけを使う構成です。通学講座の料金は含みません。">2級を通信で取る</button><button class="scn" data-tags="c" data-note="通学講座だけを使う構成です。通信講座の料金は含みません。">2級を通学で取る</button></div>
 <h2>内訳の単価（目安）</h2>
 <table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>市販テキストと問題集（3級向け）</td><td>5,200円</td><td>入門の基本セット</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>過去問と計算ドリルの追加分</td><td>3,800円</td><td>演習量を増やす用</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>通信講座（2級コース）</td><td>62,800円</td><td>動画と添削つきの想定</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>直前模試と実技対策の追加</td><td>15,800円</td><td>実技試験の対策用</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>通学講座（2級コース）</td><td>148,000円</td><td>教室受講の想定</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>AFP認定研修の追加分</td><td>22,000円</td><td>資格の活用まで考える人向け</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
 <p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
-<script>var ITEMS=[{"name": "市販テキストと問題集（3級向け）", "price": 5200, "tags": ["g1"]}, {"name": "過去問と計算ドリルの追加分", "price": 3800, "tags": ["g1"]}, {"name": "通信講座（2級コース）", "price": 62800, "tags": ["g2"]}, {"name": "直前模試と実技対策の追加", "price": 15800, "tags": ["g2"]}, {"name": "通学講座（2級コース）", "price": 148000, "tags": ["g3"]}, {"name": "AFP認定研修の追加分", "price": 22000, "tags": ["g3"]}];
+<script>var ITEMS=[{"name": "市販テキストと問題集（3級向け）", "price": 5200, "tags": ["a"]}, {"name": "過去問と計算ドリルの追加分", "price": 3800, "tags": ["a", "b", "c"]}, {"name": "通信講座（2級コース）", "price": 62800, "tags": ["b"]}, {"name": "直前模試と実技対策の追加", "price": 15800, "tags": ["b"]}, {"name": "通学講座（2級コース）", "price": 148000, "tags": ["c"]}, {"name": "AFP認定研修の追加分", "price": 22000, "tags": ["c"]}];
 function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
 var total=sel.reduce(function(s,i){return s+i.price},0);
 document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';

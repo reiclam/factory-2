@@ -1,0 +1,16 @@
+# AI民泊の始め方総額室
+
+> AI民泊の始め方総額室は、住宅宿泊事業（民泊）を始めるときの費用を、届出・消防設備・家具家電・清掃体制まで含めて計算する専門メディアです。民泊は年間営業日数の上限がある制度で、収益計画とセットで考えないと初期費用を回収できません。実家や空き家を活かす場合と、賃貸で始める場合の総額の違いも案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/minpaku-start/
+- https://reiclam.github.io/factory-2/minpaku-start/tool/
+- https://reiclam.github.io/factory-2/minpaku-start/guide1/
+- https://reiclam.github.io/factory-2/minpaku-start/guide2/
+- https://reiclam.github.io/factory-2/minpaku-start/plans/
+- https://reiclam.github.io/factory-2/minpaku-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

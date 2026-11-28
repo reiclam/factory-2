@@ -1,0 +1,16 @@
+# AIスタイリストの相談室
+
+> AIスタイリストの相談室は、パーソナルスタイリスト（買い物同行やクローゼットの相談）を使うか迷う人のために、サービス料と買い替えの服代を合わせた総額を示す専門メディアです。サービス料だけ見て安く感じる錯覚を正し、クローゼットの整理だけで済む人には同行を勧めない結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/personal-stylist/
+- https://reiclam.github.io/factory-2/personal-stylist/tool/
+- https://reiclam.github.io/factory-2/personal-stylist/guide1/
+- https://reiclam.github.io/factory-2/personal-stylist/guide2/
+- https://reiclam.github.io/factory-2/personal-stylist/plans/
+- https://reiclam.github.io/factory-2/personal-stylist/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

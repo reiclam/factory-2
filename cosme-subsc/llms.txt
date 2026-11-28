@@ -1,0 +1,16 @@
+# AIコスメの相談室
+
+> AIコスメの相談室は、コスメのサブスク（定期便）を考える人のために、月額の合計と、届くアイテムを自分で買った場合との違いを比べる専門メディアです。使わないアイテムが溜まる失敗の仕組みを示し、使うものが決まっている人には定期便を勧めない結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/cosme-subsc/
+- https://reiclam.github.io/factory-2/cosme-subsc/tool/
+- https://reiclam.github.io/factory-2/cosme-subsc/guide1/
+- https://reiclam.github.io/factory-2/cosme-subsc/guide2/
+- https://reiclam.github.io/factory-2/cosme-subsc/plans/
+- https://reiclam.github.io/factory-2/cosme-subsc/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI公立小の学用品室
+
+> AI公立小の学用品室は、授業料がかからない公立でも、体操服や上履き、算数セットなど指定品の合計が見えず、学校ごとに違う点も不安と感じる人のために、公立小学校の学用品にかかる費用を条件別に計算する専門メディアです。高い構成を勧めるのではなく、最小の始め方で足りる人にはその結論を、必要な人にだけ大きな構成の総額を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/shogaku-gakuyohin/
+- https://reiclam.github.io/factory-2/shogaku-gakuyohin/tool/
+- https://reiclam.github.io/factory-2/shogaku-gakuyohin/guide1/
+- https://reiclam.github.io/factory-2/shogaku-gakuyohin/guide2/
+- https://reiclam.github.io/factory-2/shogaku-gakuyohin/plans/
+- https://reiclam.github.io/factory-2/shogaku-gakuyohin/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

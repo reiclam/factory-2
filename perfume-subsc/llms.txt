@@ -1,0 +1,16 @@
+# AI香水の相談室
+
+> AI香水の相談室は、香水を試したいけれど現品を使い切れない人のために、サブスク（定期便）・小分け販売・現品購入の総額と向き不向きを比べる専門メディアです。月額の安さではなく、1mlあたりの金額と自分の使用量で判断し、好きな香りが決まっている人にはサブスクを勧めない結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/perfume-subsc/
+- https://reiclam.github.io/factory-2/perfume-subsc/tool/
+- https://reiclam.github.io/factory-2/perfume-subsc/guide1/
+- https://reiclam.github.io/factory-2/perfume-subsc/guide2/
+- https://reiclam.github.io/factory-2/perfume-subsc/plans/
+- https://reiclam.github.io/factory-2/perfume-subsc/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

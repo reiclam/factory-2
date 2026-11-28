@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reiclam.github.io/factory-2/kaigo-shoninsha-cost/sitemap.xml

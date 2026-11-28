@@ -1,0 +1,16 @@
+# AIおむつ総額の相談室
+
+> AIおむつ総額の相談室は、おむつの月額とサイズアップの判断に迷う家庭のために、タイプ別の月額と替え時を計算する専門メディアです。紙おむつのパンツ期は月13,500円、布おむつ中心の組み立ては月11,000円が目安で、安さだけで選んで漏れや肌トラブルの負担が増える選び方にならないよう、替え時のサインも合わせて示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/omutsu-total/
+- https://reiclam.github.io/factory-2/omutsu-total/tool/
+- https://reiclam.github.io/factory-2/omutsu-total/guide1/
+- https://reiclam.github.io/factory-2/omutsu-total/guide2/
+- https://reiclam.github.io/factory-2/omutsu-total/plans/
+- https://reiclam.github.io/factory-2/omutsu-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

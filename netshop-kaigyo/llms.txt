@@ -1,0 +1,16 @@
+# AIネットショップ開業の総額室
+
+> AIネットショップ開業の総額室は、ネットショップを始めるときの初期費用を、開設方法ごとに計算する専門メディアです。ショップ自体は無料で開けるサービスもありますが、商品撮影・在庫の仕入れ・梱包資材・広告費まで含めると総額が見えてきます。売るものと売り方に合った開設方法を選ぶための案内をします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/netshop-kaigyo/
+- https://reiclam.github.io/factory-2/netshop-kaigyo/tool/
+- https://reiclam.github.io/factory-2/netshop-kaigyo/guide1/
+- https://reiclam.github.io/factory-2/netshop-kaigyo/guide2/
+- https://reiclam.github.io/factory-2/netshop-kaigyo/plans/
+- https://reiclam.github.io/factory-2/netshop-kaigyo/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI空き家の維持費室
+
+> AI空き家の維持費室は、実家などを空き家として持っている人のために、固定資産税や管理費、火災保険など保有にかかる年間の総額を計算し、特定空家等の税の扱いも含めて整理する専門メディアです。相続手続きそのものは扱わず、保有コストに絞ります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/akiya-kanri-cost/
+- https://reiclam.github.io/factory-2/akiya-kanri-cost/tool/
+- https://reiclam.github.io/factory-2/akiya-kanri-cost/guide1/
+- https://reiclam.github.io/factory-2/akiya-kanri-cost/guide2/
+- https://reiclam.github.io/factory-2/akiya-kanri-cost/plans/
+- https://reiclam.github.io/factory-2/akiya-kanri-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

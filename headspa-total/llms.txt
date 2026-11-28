@@ -1,0 +1,16 @@
+# AIヘッドスパの相談室
+
+> AIヘッドスパの相談室は、頭皮の疲れや髪の変化が気になってヘッドスパを考える人のために、専門店と美容室の施術の違いと、通う頻度での総額を比べる専門メディアです。リラクゼーション目的と頭皮ケア目的で選ぶ場所が変わることを示し、自宅ケアで足りる人には通わなくていい結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/headspa-total/
+- https://reiclam.github.io/factory-2/headspa-total/tool/
+- https://reiclam.github.io/factory-2/headspa-total/guide1/
+- https://reiclam.github.io/factory-2/headspa-total/guide2/
+- https://reiclam.github.io/factory-2/headspa-total/plans/
+- https://reiclam.github.io/factory-2/headspa-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

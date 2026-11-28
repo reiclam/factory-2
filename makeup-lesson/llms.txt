@@ -1,0 +1,16 @@
+# AIメイクレッスンの相談室
+
+> AIメイクレッスンの相談室は、自己流メイクに限界を感じてレッスンを考える人のために、個人レッスン・グループ講座・オンライン講座の違いと総額を比べる専門メディアです。手持ちコスメの使い方を直すだけでも変わる場合を示し、悩みが道具の問題なのか技術の問題なのかを分ける視点も案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/makeup-lesson/
+- https://reiclam.github.io/factory-2/makeup-lesson/tool/
+- https://reiclam.github.io/factory-2/makeup-lesson/guide1/
+- https://reiclam.github.io/factory-2/makeup-lesson/guide2/
+- https://reiclam.github.io/factory-2/makeup-lesson/plans/
+- https://reiclam.github.io/factory-2/makeup-lesson/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

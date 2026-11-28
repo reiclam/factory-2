@@ -1,0 +1,16 @@
+# AIジュエリーの相談室
+
+> AIジュエリーの相談室は、タンスに眠る指輪やネックレスの作り替えを考える人のために、リフォームの総額の仕組みと、売却やそのまま保管との判断材料を示す専門メディアです。石の価値と枠の費用を分けて考え、思い入れのある品は無理に作り替えない結論も案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/jewelry-reform/
+- https://reiclam.github.io/factory-2/jewelry-reform/tool/
+- https://reiclam.github.io/factory-2/jewelry-reform/guide1/
+- https://reiclam.github.io/factory-2/jewelry-reform/guide2/
+- https://reiclam.github.io/factory-2/jewelry-reform/plans/
+- https://reiclam.github.io/factory-2/jewelry-reform/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

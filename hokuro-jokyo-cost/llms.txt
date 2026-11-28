@@ -1,0 +1,16 @@
+# AIほくろ除去の相談室
+
+> AIほくろ除去の相談室は、ほくろを取りたい人のために、方法別の費用と保険の境界を整理する専門メディアです。ほくろ除去は、病気の疑いがあって取る場合は保険診療、見た目だけが目的の場合は自費診療と分かれます。レーザーと切除では跡の残り方も違うため、金額だけでなく、まず検査で状態を確認する順番を置きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/hokuro-jokyo-cost/
+- https://reiclam.github.io/factory-2/hokuro-jokyo-cost/tool/
+- https://reiclam.github.io/factory-2/hokuro-jokyo-cost/guide1/
+- https://reiclam.github.io/factory-2/hokuro-jokyo-cost/guide2/
+- https://reiclam.github.io/factory-2/hokuro-jokyo-cost/plans/
+- https://reiclam.github.io/factory-2/hokuro-jokyo-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

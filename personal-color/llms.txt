@@ -1,0 +1,16 @@
+# AIパーソナルカラーの相談室
+
+> AIパーソナルカラーの相談室は、似合う色を知るためのパーソナルカラー診断を受けたい人のために、診断方法の種類と料金の違いを比べる専門メディアです。4シーズンの判定だけでなく、ドレープの当て方や診断後の買い物への生かし方まで示し、自己診断で足りる人には有料診断を受けなくていいという結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/personal-color/
+- https://reiclam.github.io/factory-2/personal-color/tool/
+- https://reiclam.github.io/factory-2/personal-color/guide1/
+- https://reiclam.github.io/factory-2/personal-color/guide2/
+- https://reiclam.github.io/factory-2/personal-color/plans/
+- https://reiclam.github.io/factory-2/personal-color/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

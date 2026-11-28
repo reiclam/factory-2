@@ -1,0 +1,16 @@
+# AIホワイトニングの相談室
+
+> AIホワイトニングの相談室は、歯科医院ではないセルフホワイトニングやサロン型のホワイトニングを考える人のために、仕組みの違いと回数あたりの総額を比べる専門メディアです。歯そのものを漂白する歯科の施術とは扱いが違うことを先に示し、白さの目標が高い人には歯科側を案内する結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/whitening-salon/
+- https://reiclam.github.io/factory-2/whitening-salon/tool/
+- https://reiclam.github.io/factory-2/whitening-salon/guide1/
+- https://reiclam.github.io/factory-2/whitening-salon/guide2/
+- https://reiclam.github.io/factory-2/whitening-salon/plans/
+- https://reiclam.github.io/factory-2/whitening-salon/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

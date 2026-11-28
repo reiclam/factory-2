@@ -1,0 +1,16 @@
+# AI合同会社設立の総額室
+
+> AI合同会社設立の総額室は、合同会社を設立するときにかかる費用を、定款を電子で作るか紙で作るか、自分でやるか代行に頼むかで計算する専門メディアです。合同会社は株式会社より設立費が抑えられる一方、定款の作り方で印紙代の有無が変わります。手続きの全体像と総額を先に把握してから進める順番を案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/godo-gaisha/
+- https://reiclam.github.io/factory-2/godo-gaisha/tool/
+- https://reiclam.github.io/factory-2/godo-gaisha/guide1/
+- https://reiclam.github.io/factory-2/godo-gaisha/guide2/
+- https://reiclam.github.io/factory-2/godo-gaisha/plans/
+- https://reiclam.github.io/factory-2/godo-gaisha/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

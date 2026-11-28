@@ -1,0 +1,16 @@
+# AI禁煙外来の相談室
+
+> AI禁煙外来の相談室は、禁煙を考えている人のために、禁煙治療の費用と保険適用の条件を整理する専門メディアです。禁煙外来は条件を満たせば保険診療で受けられ、全期間の自己負担はタバコを買い続ける費用と比べても小さい部類です。成功を約束するものではありませんが、費用と手続きの見通しを置き、最初の一歩の判断材料にします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/kinen-gairai-cost/
+- https://reiclam.github.io/factory-2/kinen-gairai-cost/tool/
+- https://reiclam.github.io/factory-2/kinen-gairai-cost/guide1/
+- https://reiclam.github.io/factory-2/kinen-gairai-cost/guide2/
+- https://reiclam.github.io/factory-2/kinen-gairai-cost/plans/
+- https://reiclam.github.io/factory-2/kinen-gairai-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

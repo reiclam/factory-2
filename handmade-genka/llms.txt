@@ -1,0 +1,16 @@
+# AIハンドメイド販売の相談室
+
+> AIハンドメイド販売の相談室は、手作り作品を売りたい人のために、材料費だけでなく道具・梱包・販売の費用まで含めた原価の計算を比べる専門メディアです。赤字になる価格設定を防ぎます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/handmade-genka/
+- https://reiclam.github.io/factory-2/handmade-genka/tool/
+- https://reiclam.github.io/factory-2/handmade-genka/guide1/
+- https://reiclam.github.io/factory-2/handmade-genka/guide2/
+- https://reiclam.github.io/factory-2/handmade-genka/plans/
+- https://reiclam.github.io/factory-2/handmade-genka/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AIヘアカラーの相談室
+
+> AIヘアカラーの相談室は、白髪染めやおしゃれ染めを、美容室の全体カラー・根元専門のカラー店・自宅カラーのどれで続けるか迷う人のために、総額と手間の違いを比べる専門メディアです。専門店が安い理由と、美容室でしかできないことの両方を示し、髪の状態によっては専門店や自宅をお勧めしない結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/haircolor-menu/
+- https://reiclam.github.io/factory-2/haircolor-menu/tool/
+- https://reiclam.github.io/factory-2/haircolor-menu/guide1/
+- https://reiclam.github.io/factory-2/haircolor-menu/guide2/
+- https://reiclam.github.io/factory-2/haircolor-menu/plans/
+- https://reiclam.github.io/factory-2/haircolor-menu/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

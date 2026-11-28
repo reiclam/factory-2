@@ -1,0 +1,16 @@
+# AI入れ歯とブリッジの相談室
+
+> AI入れ歯とブリッジの相談室は、歯を失ったときに部分入れ歯・ブリッジ・インプラントのどれが自分の口に合うかを、総額と隣の歯への負担から判定する専門メディアです。どの方法にも向き不向きがあり、高い方法が常に正解ではありません。削れる歯があるか、外科手術を受けられるか、取り外しの手間を受け入れられるかで、答えは変わります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/ireba-bridge-hikaku/
+- https://reiclam.github.io/factory-2/ireba-bridge-hikaku/tool/
+- https://reiclam.github.io/factory-2/ireba-bridge-hikaku/guide1/
+- https://reiclam.github.io/factory-2/ireba-bridge-hikaku/guide2/
+- https://reiclam.github.io/factory-2/ireba-bridge-hikaku/plans/
+- https://reiclam.github.io/factory-2/ireba-bridge-hikaku/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI就農の始め方総額室
+
+> AI就農の始め方総額室は、新しく農業を始めるときの初期費用を、研修・農地の確保・農機具・初年度の資材費まで含めて計算する専門メディアです。家庭菜園の延長ではなく、販売を前提とした就農が対象です。研修を受けてから始める道、親元で始める道、全くの新規参入では、必要な費用とリスクが大きく異なります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/shuno-start/
+- https://reiclam.github.io/factory-2/shuno-start/tool/
+- https://reiclam.github.io/factory-2/shuno-start/guide1/
+- https://reiclam.github.io/factory-2/shuno-start/guide2/
+- https://reiclam.github.io/factory-2/shuno-start/plans/
+- https://reiclam.github.io/factory-2/shuno-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

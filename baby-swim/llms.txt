@@ -1,0 +1,16 @@
+# AIベビースイミング相談室
+
+> AIベビースイミング相談室は、生後6か月ごろから始められるベビースイミングの費用と始め時に迷う家庭のために、月謝と初期費用を通い方から計算する専門メディアです。週1回の標準的な組み立ては初月に23,000円が目安で、水に慣れる目的なら無理に早く始める必要がないことも正直にお伝えします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/baby-swim/
+- https://reiclam.github.io/factory-2/baby-swim/tool/
+- https://reiclam.github.io/factory-2/baby-swim/guide1/
+- https://reiclam.github.io/factory-2/baby-swim/guide2/
+- https://reiclam.github.io/factory-2/baby-swim/plans/
+- https://reiclam.github.io/factory-2/baby-swim/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

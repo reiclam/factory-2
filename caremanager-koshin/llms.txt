@@ -1,0 +1,16 @@
+# AIケアマネ更新研修の総額室
+
+> AIケアマネ更新研修の総額室は、介護支援専門員（ケアマネジャー）の資格更新にかかる費用を、実務経験の状況別に計算する専門メディアです。更新研修は実務の経験年数や現在の就業状況によって受講すべき課程と日数が変わり、費用も大きく異なります。自分の該当課程を確かめ、受講料・交通費・受講期間の段取りまで含めて把握するための案内をします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/caremanager-koshin/
+- https://reiclam.github.io/factory-2/caremanager-koshin/tool/
+- https://reiclam.github.io/factory-2/caremanager-koshin/guide1/
+- https://reiclam.github.io/factory-2/caremanager-koshin/guide2/
+- https://reiclam.github.io/factory-2/caremanager-koshin/plans/
+- https://reiclam.github.io/factory-2/caremanager-koshin/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

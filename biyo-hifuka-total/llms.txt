@@ -1,0 +1,16 @@
+# AI美容皮膚科の相談室
+
+> AI美容皮膚科の相談室は、シミ・そばかす・肝斑が気になって美容皮膚科を考える人のために、レーザーや光治療の種類と回数から総額を先に示す専門メディアです。健康保険の治療とは別に、美容目的の自由診療だけを扱います。シミの種類によっては施術が逆効果になることもあるため、まず診察が先という順番も案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/biyo-hifuka-total/
+- https://reiclam.github.io/factory-2/biyo-hifuka-total/tool/
+- https://reiclam.github.io/factory-2/biyo-hifuka-total/guide1/
+- https://reiclam.github.io/factory-2/biyo-hifuka-total/guide2/
+- https://reiclam.github.io/factory-2/biyo-hifuka-total/plans/
+- https://reiclam.github.io/factory-2/biyo-hifuka-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

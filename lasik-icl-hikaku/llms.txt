@@ -1,0 +1,16 @@
+# AIレーシックとICLの相談室
+
+> AIレーシックとICLの相談室は、眼鏡やコンタクトから離れたい人のために、角膜を削るレーシックと、レンズを入れるICLの向き不向きを費用と条件から判定する専門メディアです。どちらが優れているかではなく、角膜の厚み、近視の強さ、将来の白内障手術まで含めた条件で答えが変わります。手術を受けないという結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/lasik-icl-hikaku/
+- https://reiclam.github.io/factory-2/lasik-icl-hikaku/tool/
+- https://reiclam.github.io/factory-2/lasik-icl-hikaku/guide1/
+- https://reiclam.github.io/factory-2/lasik-icl-hikaku/guide2/
+- https://reiclam.github.io/factory-2/lasik-icl-hikaku/plans/
+- https://reiclam.github.io/factory-2/lasik-icl-hikaku/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

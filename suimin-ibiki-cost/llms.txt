@@ -1,0 +1,16 @@
+# AI睡眠といびきの相談室
+
+> AI睡眠といびきの相談室は、いびきや日中の眠気で悩む人のために、睡眠外来の検査と治療の費用の段階を整理する専門メディアです。睡眠時無呼吸の検査は自宅の簡易検査から始まり、必要に応じて入院の精密検査へ進みます。治療が始まると機器の月額が続くため、検査代だけでなく継続の費用まで置くことが大切です。診断は医療機関が行うもので、このサイトは費用と手続きの情報を置きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/suimin-ibiki-cost/
+- https://reiclam.github.io/factory-2/suimin-ibiki-cost/tool/
+- https://reiclam.github.io/factory-2/suimin-ibiki-cost/guide1/
+- https://reiclam.github.io/factory-2/suimin-ibiki-cost/guide2/
+- https://reiclam.github.io/factory-2/suimin-ibiki-cost/plans/
+- https://reiclam.github.io/factory-2/suimin-ibiki-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

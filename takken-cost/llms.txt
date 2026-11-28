@@ -1,0 +1,16 @@
+# AI宅建取得の相談室
+
+> AI宅建取得の相談室は、不動産の仕事や転職のために宅建を取りたい人のために、独学・通信講座・通学講座の総額を比べる専門メディアです。講座を勧める前に、独学で足りる人の条件も示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/takken-cost/
+- https://reiclam.github.io/factory-2/takken-cost/tool/
+- https://reiclam.github.io/factory-2/takken-cost/guide1/
+- https://reiclam.github.io/factory-2/takken-cost/guide2/
+- https://reiclam.github.io/factory-2/takken-cost/plans/
+- https://reiclam.github.io/factory-2/takken-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

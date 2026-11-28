@@ -1,0 +1,16 @@
+# AI靴の相談室
+
+> AI靴の相談室は、気に入った靴の傷みや、足に合う靴が見つからない悩みに対して、修理・オーダー・買い替えの総額を比べる専門メディアです。修理できる範囲と、直しても長く使えない状態の見分けを示し、買い替えた方が安い場合の結論も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/kutsu-repair/
+- https://reiclam.github.io/factory-2/kutsu-repair/tool/
+- https://reiclam.github.io/factory-2/kutsu-repair/guide1/
+- https://reiclam.github.io/factory-2/kutsu-repair/guide2/
+- https://reiclam.github.io/factory-2/kutsu-repair/plans/
+- https://reiclam.github.io/factory-2/kutsu-repair/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

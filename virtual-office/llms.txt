@@ -1,0 +1,16 @@
+# AIバーチャルオフィスの判断室
+
+> AIバーチャルオフィスの判断室は、起業や副業でバーチャルオフィスを使うべきかを、用途別に判定する専門メディアです。自宅住所を公開したくない人にとって魅力的な選択肢ですが、業種によっては許認可や銀行口座の開設で制約が出る場合があります。借りる前に、自分の用途で本当に使えるかを確かめるための案内をします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/virtual-office/
+- https://reiclam.github.io/factory-2/virtual-office/tool/
+- https://reiclam.github.io/factory-2/virtual-office/guide1/
+- https://reiclam.github.io/factory-2/virtual-office/guide2/
+- https://reiclam.github.io/factory-2/virtual-office/plans/
+- https://reiclam.github.io/factory-2/virtual-office/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

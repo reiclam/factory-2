@@ -1,0 +1,16 @@
+# AI着物の相談室
+
+> AI着物の相談室は、七五三・訪問着・式典などで着物を着る機会がある人のために、レンタルと購入の総額を行事の回数から比べる専門メディアです。着付けや小物まで含めた実際の持ち出しを示し、着る機会が一度きりの人には買わない結論を、実家の着物がある人には仕立て直しの選択も案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/kimono-rental/
+- https://reiclam.github.io/factory-2/kimono-rental/tool/
+- https://reiclam.github.io/factory-2/kimono-rental/guide1/
+- https://reiclam.github.io/factory-2/kimono-rental/guide2/
+- https://reiclam.github.io/factory-2/kimono-rental/plans/
+- https://reiclam.github.io/factory-2/kimono-rental/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI整体と接骨院の相談室
+
+> AI整体と接骨院の相談室は、肩こりや腰の不調で通院を考える人のために、整体と接骨院の費用の仕組みと保険の境界を整理する専門メディアです。接骨院の保険は原因がはっきりしたケガが対象で、慢性の肩こりは自費になります。この境界を知らないまま回数券を買うと、総額の見通しが外れます。効果を約束するのではなく、費用と通い方の判断材料を置きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/seitai-sekkotsu-cost/
+- https://reiclam.github.io/factory-2/seitai-sekkotsu-cost/tool/
+- https://reiclam.github.io/factory-2/seitai-sekkotsu-cost/guide1/
+- https://reiclam.github.io/factory-2/seitai-sekkotsu-cost/guide2/
+- https://reiclam.github.io/factory-2/seitai-sekkotsu-cost/plans/
+- https://reiclam.github.io/factory-2/seitai-sekkotsu-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

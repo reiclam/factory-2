@@ -1,0 +1,16 @@
+# AI猫砂とトイレ総額室
+
+> AI猫砂とトイレ総額室は、猫と暮らす人の毎月の固定費である猫砂について、固まる砂、システムトイレ、紙の砂など種類ごとの年間総額と、自治体の捨て方の違いまで比べる専門メディアです。安さだけで替えると猫が使わなくなる失敗も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/cat-toilet-suna/
+- https://reiclam.github.io/factory-2/cat-toilet-suna/tool/
+- https://reiclam.github.io/factory-2/cat-toilet-suna/guide1/
+- https://reiclam.github.io/factory-2/cat-toilet-suna/guide2/
+- https://reiclam.github.io/factory-2/cat-toilet-suna/plans/
+- https://reiclam.github.io/factory-2/cat-toilet-suna/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

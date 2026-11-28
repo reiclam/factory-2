@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>七五三の総額の総額計算｜AI七五三の総額室</title><meta name="description" content="始め方に近いボタンを押すと、必要な項目の合計が切り替わります。価格は相場の目安（出典なし・要確認）です。"><link rel="canonical" href="https://reiclam.github.io/factory-2/shichigosan-total/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI七五三の総額室"><meta property="og:title" content="七五三の総額の総額計算｜AI七五三の総額室"><meta property="og:description" content="始め方に近いボタンを押すと、必要な項目の合計が切り替わります。価格は相場の目安（出典なし・要確認）です。"><meta property="og:url" content="https://reiclam.github.io/factory-2/shichigosan-total/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AI七五三の総額室", "url": "https://reiclam.github.io/factory-2/shichigosan-total/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'shichigosan-total'});
+function helped(a,e){try{var p={site:'shichigosan-total',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'shichigosan-total'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AI七五三の総額室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">始め方の順番</a><a href="../guide2/index.html">続け方と見直し</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>七五三の総額の総額計算</h1>
+<p>始め方に近いボタンを押すと、必要な項目の合計が切り替わります。価格は相場の目安（出典なし・要確認）です。</p>
+<div class="answer"><div>まず答え（参拝だけの最小の場合）</div><div class="big" id="total">総額の目安 39,800円</div><div id="detail">着物レンタル・着付け 29,800円 ＋ 祈祷料（初穂料） 10,000円</div><div id="snote" style="margin-top:8px">衣装と祈祷だけの構成</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="min" data-note="衣装と祈祷だけの構成">参拝だけの最小</button><button class="scn" data-tags="std" data-note="食事会まで含む標準">撮影まで含む標準</button><button class="scn" data-tags="full" data-note="家族全員の支度を含む">親の支度まで含む</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>着物レンタル・着付け</td><td>29,800円</td><td>子どもの衣装一式</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>祈祷料（初穂料）</td><td>10,000円</td><td>神社でのご祈祷</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>写真撮影・データ</td><td>35,000円</td><td>スタジオ撮影の中心費用</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>家族の食事会</td><td>24,000円</td><td>参拝後の会食</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>親の服装・美容費</td><td>22,000円</td><td>母親の着付け等</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "着物レンタル・着付け", "price": 29800, "tags": ["min", "std", "full"]}, {"name": "祈祷料（初穂料）", "price": 10000, "tags": ["min", "std", "full"]}, {"name": "写真撮影・データ", "price": 35000, "tags": ["std", "full"]}, {"name": "家族の食事会", "price": 24000, "tags": ["std", "full"]}, {"name": "親の服装・美容費", "price": 22000, "tags": ["full"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AI七五三の総額室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

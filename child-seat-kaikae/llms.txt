@@ -1,0 +1,16 @@
+# AIチャイルドシート買い替え相談室
+
+> AIチャイルドシート買い替え相談室は、チャイルドシートからジュニアシートへの切り替え時期に迷う家庭のために、子の体格と車の条件から「まだ使える」「そろそろ買い替え」を判定する専門メディアです。早く替えすぎても遅すぎても安全面の心配が残るため、体格の条件を先に確認します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/child-seat-kaikae/
+- https://reiclam.github.io/factory-2/child-seat-kaikae/tool/
+- https://reiclam.github.io/factory-2/child-seat-kaikae/guide1/
+- https://reiclam.github.io/factory-2/child-seat-kaikae/guide2/
+- https://reiclam.github.io/factory-2/child-seat-kaikae/plans/
+- https://reiclam.github.io/factory-2/child-seat-kaikae/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

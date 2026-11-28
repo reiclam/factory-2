@@ -1,0 +1,16 @@
+# AI医療事務の判断室
+
+> AI医療事務の判断室は、医療事務の仕事を始めるときの資格の要否を、働き方別に判定する専門メディアです。医療事務には法律上の必須資格がなく、民間資格を持たずに応募できる求人も多くあります。資格講座に申し込む前に、目指す働き方で資格がどう評価されるかを確認するための案内をします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/iryo-jimu/
+- https://reiclam.github.io/factory-2/iryo-jimu/tool/
+- https://reiclam.github.io/factory-2/iryo-jimu/guide1/
+- https://reiclam.github.io/factory-2/iryo-jimu/guide2/
+- https://reiclam.github.io/factory-2/iryo-jimu/plans/
+- https://reiclam.github.io/factory-2/iryo-jimu/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

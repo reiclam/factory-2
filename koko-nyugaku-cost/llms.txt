@@ -1,0 +1,16 @@
+# AI高校入学費用の相談室
+
+> AI高校入学費用の相談室は、入学金や授業料以外に、制服・教科書・タブレット端末など入学直後にまとめて出る費用の総額が読めないと感じる人のために、高校の入学費用にかかる費用を条件別に計算する専門メディアです。高い構成を勧めるのではなく、最小の始め方で足りる人にはその結論を、必要な人にだけ大きな構成の総額を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/koko-nyugaku-cost/
+- https://reiclam.github.io/factory-2/koko-nyugaku-cost/tool/
+- https://reiclam.github.io/factory-2/koko-nyugaku-cost/guide1/
+- https://reiclam.github.io/factory-2/koko-nyugaku-cost/guide2/
+- https://reiclam.github.io/factory-2/koko-nyugaku-cost/plans/
+- https://reiclam.github.io/factory-2/koko-nyugaku-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

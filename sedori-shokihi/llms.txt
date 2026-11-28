@@ -1,0 +1,16 @@
+# AIせどり・物販の相談室
+
+> AIせどり・物販の相談室は、せどりや物販を副業にしたい人のために、初期費用と在庫リスクを比べる専門メディアです。売れる前提ではなく、売れ残る場合も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/sedori-shokihi/
+- https://reiclam.github.io/factory-2/sedori-shokihi/tool/
+- https://reiclam.github.io/factory-2/sedori-shokihi/guide1/
+- https://reiclam.github.io/factory-2/sedori-shokihi/guide2/
+- https://reiclam.github.io/factory-2/sedori-shokihi/plans/
+- https://reiclam.github.io/factory-2/sedori-shokihi/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

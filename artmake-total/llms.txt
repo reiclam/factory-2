@@ -1,0 +1,16 @@
+# AIアートメイクの相談室
+
+> AIアートメイクの相談室は、眉やアイラインのアートメイクを考える人のために、定着までに必要な回数と総額、そして数年後の色の変化まで含めて判断材料を示す専門メディアです。医療機関で受ける施術であること、1回で完成しないこと、完全に消えるわけではないことを先に伝え、勢いで決めないための情報を置きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/artmake-total/
+- https://reiclam.github.io/factory-2/artmake-total/tool/
+- https://reiclam.github.io/factory-2/artmake-total/guide1/
+- https://reiclam.github.io/factory-2/artmake-total/guide2/
+- https://reiclam.github.io/factory-2/artmake-total/plans/
+- https://reiclam.github.io/factory-2/artmake-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

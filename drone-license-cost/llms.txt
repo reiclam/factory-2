@@ -1,0 +1,16 @@
+# AIドローン資格の相談室
+
+> AIドローン資格の相談室は、仕事でドローンを使いたい人のために、国家資格の講習費用と、資格が本当に必要な場面を比べる専門メディアです。趣味の飛行には資格が要らない場合も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/drone-license-cost/
+- https://reiclam.github.io/factory-2/drone-license-cost/tool/
+- https://reiclam.github.io/factory-2/drone-license-cost/guide1/
+- https://reiclam.github.io/factory-2/drone-license-cost/guide2/
+- https://reiclam.github.io/factory-2/drone-license-cost/plans/
+- https://reiclam.github.io/factory-2/drone-license-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

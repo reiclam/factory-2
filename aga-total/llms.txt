@@ -1,0 +1,16 @@
+# AI AGA治療の相談室
+
+> AI AGA治療の相談室は、薄毛の治療を考える男性のために、薬の組み合わせ別の月額と、続ける期間の総額を計算する専門メディアです。AGA治療は全額自費で、効果の感じ方には個人差があり、やめると元の状態に戻っていくとされるため、月額×期間の見通しが判断の中心になります。効果を断定せず、費用と続け方の情報に徹します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/aga-total/
+- https://reiclam.github.io/factory-2/aga-total/tool/
+- https://reiclam.github.io/factory-2/aga-total/guide1/
+- https://reiclam.github.io/factory-2/aga-total/guide2/
+- https://reiclam.github.io/factory-2/aga-total/plans/
+- https://reiclam.github.io/factory-2/aga-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

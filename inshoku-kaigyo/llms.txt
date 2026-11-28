@@ -1,0 +1,16 @@
+# AI飲食店開業の総額室
+
+> AI飲食店開業の総額室は、小さな飲食店を開くときの初期費用を、物件取得費・内装・厨房機器・運転資金まで含めて計算する専門メディアです。開業費は見積もりの取り方で大きく変わり、居抜き物件を使うかどうかが最大の分かれ目です。融資の相談に行く前に、総額の全体像をつかむための案内をします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/inshoku-kaigyo/
+- https://reiclam.github.io/factory-2/inshoku-kaigyo/tool/
+- https://reiclam.github.io/factory-2/inshoku-kaigyo/guide1/
+- https://reiclam.github.io/factory-2/inshoku-kaigyo/guide2/
+- https://reiclam.github.io/factory-2/inshoku-kaigyo/plans/
+- https://reiclam.github.io/factory-2/inshoku-kaigyo/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

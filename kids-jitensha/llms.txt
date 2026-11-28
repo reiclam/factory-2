@@ -1,0 +1,16 @@
+# AI子どもの自転車相談室
+
+> AI子どもの自転車相談室は、キックバイクからペダル付き自転車への進め方に迷う家庭のために、進め方別の総額を計算する専門メディアです。キックバイクをペダル化する進め方は21,500円、幼児用自転車に乗り換える進め方は40,500円が目安で、まだ体格が届かない時期には「まだ買わなくていい」という結論も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/kids-jitensha/
+- https://reiclam.github.io/factory-2/kids-jitensha/tool/
+- https://reiclam.github.io/factory-2/kids-jitensha/guide1/
+- https://reiclam.github.io/factory-2/kids-jitensha/guide2/
+- https://reiclam.github.io/factory-2/kids-jitensha/plans/
+- https://reiclam.github.io/factory-2/kids-jitensha/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

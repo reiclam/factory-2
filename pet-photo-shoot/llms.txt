@@ -1,0 +1,16 @@
+# AIペット写真撮影の相談室
+
+> AIペット写真撮影の相談室は、記念日や高齢のペットとの思い出を写真に残したい人のために、スタジオ撮影、出張撮影、セルフ撮影の総額と向き不向きを比べる専門メディアです。データとアルバムの料金体系の違いも含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/pet-photo-shoot/
+- https://reiclam.github.io/factory-2/pet-photo-shoot/tool/
+- https://reiclam.github.io/factory-2/pet-photo-shoot/guide1/
+- https://reiclam.github.io/factory-2/pet-photo-shoot/guide2/
+- https://reiclam.github.io/factory-2/pet-photo-shoot/plans/
+- https://reiclam.github.io/factory-2/pet-photo-shoot/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

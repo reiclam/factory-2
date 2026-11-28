@@ -1,0 +1,16 @@
+# AIエステ契約の相談室
+
+> AIエステ契約の相談室は、フェイシャルや痩身の体験に行ってコース契約を勧められている人のために、回数・期間・解約条件から契約の総額と注意点をチェックする専門メディアです。体験価格の安さで決めず、払い終わるまでの合計と、やめたくなったときの扱いを先に確かめます。通う目的が曖昧な人には、契約しないという結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/este-keiyaku/
+- https://reiclam.github.io/factory-2/este-keiyaku/tool/
+- https://reiclam.github.io/factory-2/este-keiyaku/guide1/
+- https://reiclam.github.io/factory-2/este-keiyaku/guide2/
+- https://reiclam.github.io/factory-2/este-keiyaku/plans/
+- https://reiclam.github.io/factory-2/este-keiyaku/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI犬のトリミング総額室
+
+> AI犬のトリミング総額室は、サロン料金が犬種とオプションで変わり、年間の合計が見えないと感じる人のために、シャンプーだけ・カット込み・自宅シャンプー併用の3通りで総額を比べる専門メディアです。毎回フルコースが前提ではなく、皮膚の状態によっては間隔を空ける結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/dog-trimming/
+- https://reiclam.github.io/factory-2/dog-trimming/tool/
+- https://reiclam.github.io/factory-2/dog-trimming/guide1/
+- https://reiclam.github.io/factory-2/dog-trimming/guide2/
+- https://reiclam.github.io/factory-2/dog-trimming/plans/
+- https://reiclam.github.io/factory-2/dog-trimming/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

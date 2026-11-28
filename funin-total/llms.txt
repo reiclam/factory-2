@@ -1,0 +1,16 @@
+# AI不妊治療の相談室
+
+> AI不妊治療の相談室は、不妊治療を考え始めた夫婦のために、治療の段階ごとの費用と、保険適用の回数や年齢の条件を整理する専門メディアです。不妊治療は保険適用が広がった一方、先進医療や凍結保存など自費分が残り、総額の見通しが立てにくい領域です。治療の効果を約束するものではなく、費用と手続きの見通しを置くことに徹します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/funin-total/
+- https://reiclam.github.io/factory-2/funin-total/tool/
+- https://reiclam.github.io/factory-2/funin-total/guide1/
+- https://reiclam.github.io/factory-2/funin-total/guide2/
+- https://reiclam.github.io/factory-2/funin-total/plans/
+- https://reiclam.github.io/factory-2/funin-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

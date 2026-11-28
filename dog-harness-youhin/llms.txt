@@ -1,0 +1,16 @@
+# AI犬の用品総額室
+
+> AI犬の用品総額室は、首輪とリードだけで始めた人が、ハーネスへの買い替え、雨の日の服、肉球を守る靴などを買い足していくときの総額を整理する専門メディアです。サイズが合わず買い直す無駄を減らす測り方も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/dog-harness-youhin/
+- https://reiclam.github.io/factory-2/dog-harness-youhin/tool/
+- https://reiclam.github.io/factory-2/dog-harness-youhin/guide1/
+- https://reiclam.github.io/factory-2/dog-harness-youhin/guide2/
+- https://reiclam.github.io/factory-2/dog-harness-youhin/plans/
+- https://reiclam.github.io/factory-2/dog-harness-youhin/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

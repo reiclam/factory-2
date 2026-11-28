@@ -1,0 +1,16 @@
+# AIベビーカー買い替え相談室
+
+> AIベビーカー買い替え相談室は、今のベビーカーに不満が出てきた家庭のために、買い替えと2台持ちの総額を使い方から計算する専門メディアです。A型1台で押し切る構成は54,000円が目安で、買い替えの必要がない家庭には「今の1台で十分」という結論も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/stroller-kaikae/
+- https://reiclam.github.io/factory-2/stroller-kaikae/tool/
+- https://reiclam.github.io/factory-2/stroller-kaikae/guide1/
+- https://reiclam.github.io/factory-2/stroller-kaikae/guide2/
+- https://reiclam.github.io/factory-2/stroller-kaikae/plans/
+- https://reiclam.github.io/factory-2/stroller-kaikae/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

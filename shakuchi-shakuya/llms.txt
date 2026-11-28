@@ -1,0 +1,16 @@
+# AI借地・借家の更新室
+
+> AI借地・借家の更新室は、借地上の家に住む人や長期の借家の人のために、契約更新の際の更新料の考え方と、更新拒絶や立退きを求められた場合の制度の概要、相談にかかる費用の目安を整理する専門メディアです。法律判断は断定しません。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/shakuchi-shakuya/
+- https://reiclam.github.io/factory-2/shakuchi-shakuya/tool/
+- https://reiclam.github.io/factory-2/shakuchi-shakuya/guide1/
+- https://reiclam.github.io/factory-2/shakuchi-shakuya/guide2/
+- https://reiclam.github.io/factory-2/shakuchi-shakuya/plans/
+- https://reiclam.github.io/factory-2/shakuchi-shakuya/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

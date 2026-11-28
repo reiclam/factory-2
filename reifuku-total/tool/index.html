@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>礼服の総額計算｜AI礼服の相談室</title><meta name="description" content="状況に近いボタンを押すと、一式の総額の目安が切り替わります。金額は相場の目安です。"><link rel="canonical" href="https://reiclam.github.io/factory-2/reifuku-total/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI礼服の相談室"><meta property="og:title" content="礼服の総額計算｜AI礼服の相談室"><meta property="og:description" content="状況に近いボタンを押すと、一式の総額の目安が切り替わります。金額は相場の目安です。"><meta property="og:url" content="https://reiclam.github.io/factory-2/reifuku-total/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AI礼服の相談室", "url": "https://reiclam.github.io/factory-2/reifuku-total/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'reifuku-total'});
+function helped(a,e){try{var p={site:'reifuku-total',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'reifuku-total'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AI礼服の相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">レンタルの使い方</a><a href="../guide2/index.html">一式の内訳</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>礼服の総額計算</h1>
+<p>状況に近いボタンを押すと、一式の総額の目安が切り替わります。金額は相場の目安です。</p>
+<div class="answer"><div>まず答え（購入して備えるの場合）</div><div class="big" id="total">総額の目安 63,800円</div><div id="detail">喪服一式（アンサンブル） 39,800円 ＋ 数珠・バッグ・靴などの小物一式 12,800円 ＋ 礼服のクリーニング 3,500円 ＋ 体型変化に合わせたお直し 7,700円</div><div id="snote" style="margin-top:8px">今後も着る機会が見込める人の構成です。</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="buy" data-note="今後も着る機会が見込める人の構成です。">購入して備える</button><button class="scn" data-tags="rent" data-note="今回だけ・体型が変わりやすい人の構成です。">レンタルで済ませる</button><button class="scn" data-tags="rent,rent2" data-note="数珠は貸し借りしないため購入に回す構成です。">レンタル＋数珠は購入</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>喪服一式（アンサンブル）</td><td>39,800円</td><td>ワンピースとジャケットの基本形</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>数珠・バッグ・靴などの小物一式</td><td>12,800円</td><td>礼服に合わせる小物の合計</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>喪服レンタル（2泊3日）</td><td>9,800円</td><td>急な場面で借りる構成</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>礼服のクリーニング</td><td>3,500円</td><td>着た後の手入れ</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>体型変化に合わせたお直し</td><td>7,700円</td><td>裾やウエストの調整</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>数珠のみ購入</td><td>5,500円</td><td>レンタル利用でも数珠は自分のものを用意</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "喪服一式（アンサンブル）", "price": 39800, "tags": ["buy"]}, {"name": "数珠・バッグ・靴などの小物一式", "price": 12800, "tags": ["buy", "rent"]}, {"name": "喪服レンタル（2泊3日）", "price": 9800, "tags": ["rent"]}, {"name": "礼服のクリーニング", "price": 3500, "tags": ["buy"]}, {"name": "体型変化に合わせたお直し", "price": 7700, "tags": ["buy"]}, {"name": "数珠のみ購入", "price": 5500, "tags": ["rent2"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AI礼服の相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

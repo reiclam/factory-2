@@ -1,0 +1,16 @@
+# AI保育士資格の相談室
+
+> AI保育士資格の相談室は、保育の仕事に就きたい人のために、国家試験で取る場合と養成学校で取る場合の総額を比べる専門メディアです。受験資格があるかどうかから確認します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/hoikushi-cost/
+- https://reiclam.github.io/factory-2/hoikushi-cost/tool/
+- https://reiclam.github.io/factory-2/hoikushi-cost/guide1/
+- https://reiclam.github.io/factory-2/hoikushi-cost/guide2/
+- https://reiclam.github.io/factory-2/hoikushi-cost/plans/
+- https://reiclam.github.io/factory-2/hoikushi-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

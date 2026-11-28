@@ -1,0 +1,16 @@
+# AI子どもの靴相談室
+
+> AI子どもの靴相談室は、ファーストシューズ以降の靴の買い替え時期と費用に迷う家庭のために、サイズアウトのサインと買い方の総額を計算する専門メディアです。歩き始めの時期の組み立ては11,500円が目安で、まだサイズに余裕がある場合は「買い替えなくていい」という結論も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/kids-shoes/
+- https://reiclam.github.io/factory-2/kids-shoes/tool/
+- https://reiclam.github.io/factory-2/kids-shoes/guide1/
+- https://reiclam.github.io/factory-2/kids-shoes/guide2/
+- https://reiclam.github.io/factory-2/kids-shoes/plans/
+- https://reiclam.github.io/factory-2/kids-shoes/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

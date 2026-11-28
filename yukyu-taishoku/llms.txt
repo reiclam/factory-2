@@ -1,0 +1,16 @@
+# AI有給と退職日の相談室
+
+> AI有給と退職日の相談室は、退職を考えるときの有給休暇の消化と退職日の決め方を、条件別に判定する専門メディアです。有給を何日使えるか、退職日を月末にするかどうかで、社会保険料や次の職場への影響が変わります。会社の規定と就業規則を確認する前提で、組み合わせの考え方を案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/yukyu-taishoku/
+- https://reiclam.github.io/factory-2/yukyu-taishoku/tool/
+- https://reiclam.github.io/factory-2/yukyu-taishoku/guide1/
+- https://reiclam.github.io/factory-2/yukyu-taishoku/guide2/
+- https://reiclam.github.io/factory-2/yukyu-taishoku/plans/
+- https://reiclam.github.io/factory-2/yukyu-taishoku/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

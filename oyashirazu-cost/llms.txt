@@ -1,0 +1,16 @@
+# AI親知らず抜歯の相談室
+
+> AI親知らず抜歯の相談室は、親知らずを抜くべきか迷っている人のために、生え方別の自己負担と、抜く・抜かないの判断材料を整理する専門メディアです。親知らずの抜歯は保険診療のため総額の心配は自由診療ほど大きくありませんが、生え方によって難易度と通院回数が変わり、大学病院への紹介になる場合もあります。費用と一緒に、抜く理由と抜かない理由を置きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/oyashirazu-cost/
+- https://reiclam.github.io/factory-2/oyashirazu-cost/tool/
+- https://reiclam.github.io/factory-2/oyashirazu-cost/guide1/
+- https://reiclam.github.io/factory-2/oyashirazu-cost/guide2/
+- https://reiclam.github.io/factory-2/oyashirazu-cost/plans/
+- https://reiclam.github.io/factory-2/oyashirazu-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

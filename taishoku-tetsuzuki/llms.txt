@@ -1,0 +1,16 @@
+# AI退職手続きチェック室
+
+> AI退職手続きチェック室は、退職前後に必要になる手続きの進み具合をチェックする専門メディアです。健康保険と年金の切り替え、雇用保険、住民税の納付など、退職後の手続きには期限があるものが多く、漏れると負担が増えます。退職エージェントでも転職活動でもなく、「辞める手続きそのもの」の確認に絞った案内をします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/taishoku-tetsuzuki/
+- https://reiclam.github.io/factory-2/taishoku-tetsuzuki/tool/
+- https://reiclam.github.io/factory-2/taishoku-tetsuzuki/guide1/
+- https://reiclam.github.io/factory-2/taishoku-tetsuzuki/guide2/
+- https://reiclam.github.io/factory-2/taishoku-tetsuzuki/plans/
+- https://reiclam.github.io/factory-2/taishoku-tetsuzuki/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

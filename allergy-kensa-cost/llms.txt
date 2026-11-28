@@ -1,0 +1,16 @@
+# AIアレルギー検査の相談室
+
+> AIアレルギー検査の相談室は、アレルギーの原因を調べたい人のために、検査の費用と項目の選び方を整理する専門メディアです。血液検査は症状がある場合に保険が使え、調べる項目の数で自己負担が変わります。一方、ネットで申し込む自費の検査キットには、結果の解釈に注意が要るものもあります。数値の読み方の前提も含めて置きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/allergy-kensa-cost/
+- https://reiclam.github.io/factory-2/allergy-kensa-cost/tool/
+- https://reiclam.github.io/factory-2/allergy-kensa-cost/guide1/
+- https://reiclam.github.io/factory-2/allergy-kensa-cost/guide2/
+- https://reiclam.github.io/factory-2/allergy-kensa-cost/plans/
+- https://reiclam.github.io/factory-2/allergy-kensa-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

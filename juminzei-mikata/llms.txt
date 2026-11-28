@@ -1,0 +1,16 @@
+# AI住民税の通知の見方室
+
+> AI住民税の通知の見方室は、住民税の決定通知書を受け取った人のために、税額の計算の土台（前年の所得）と通知書の各欄の見方、控除が反映されているかの確認ポイントを整理する専門メディアです。個別の税額の正誤は断定しません。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/juminzei-mikata/
+- https://reiclam.github.io/factory-2/juminzei-mikata/tool/
+- https://reiclam.github.io/factory-2/juminzei-mikata/guide1/
+- https://reiclam.github.io/factory-2/juminzei-mikata/guide2/
+- https://reiclam.github.io/factory-2/juminzei-mikata/plans/
+- https://reiclam.github.io/factory-2/juminzei-mikata/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

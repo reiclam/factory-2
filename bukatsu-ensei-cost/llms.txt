@@ -1,0 +1,16 @@
+# AI部活遠征費の相談室
+
+> AI部活遠征費の相談室は、中高の部活の遠征費・合宿費と道具の総額について、案内に書かれた金額だけでは見えない追加費用まで含めて計算する専門メディアです。遠征や合宿が年に何回あり、いくら用意すべきかが見えないという悩みに、総額の計算と「まだ始めなくていい」という結論も含めて答えます。子ども本人の気持ちと家庭の予定に合わない場合は、申し込みを急がない判断を正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/bukatsu-ensei-cost/
+- https://reiclam.github.io/factory-2/bukatsu-ensei-cost/tool/
+- https://reiclam.github.io/factory-2/bukatsu-ensei-cost/guide1/
+- https://reiclam.github.io/factory-2/bukatsu-ensei-cost/guide2/
+- https://reiclam.github.io/factory-2/bukatsu-ensei-cost/plans/
+- https://reiclam.github.io/factory-2/bukatsu-ensei-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

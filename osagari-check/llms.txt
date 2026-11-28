@@ -1,0 +1,16 @@
+# AIおさがり判断の相談室
+
+> AIおさがり判断の相談室は、親戚や友人からベビー用品を譲り受ける場面で、「使ってよい物」と「安全のために避ける物」を分ける判断チェックの専門メディアです。服のように気軽に回せる物と、チャイルドシートのように履歴が分からないと危険な物は分けて考える必要があります。答えた範囲での目安として、品目ごとの確認ポイントを示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/osagari-check/
+- https://reiclam.github.io/factory-2/osagari-check/tool/
+- https://reiclam.github.io/factory-2/osagari-check/guide1/
+- https://reiclam.github.io/factory-2/osagari-check/guide2/
+- https://reiclam.github.io/factory-2/osagari-check/plans/
+- https://reiclam.github.io/factory-2/osagari-check/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

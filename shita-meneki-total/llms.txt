@@ -1,0 +1,16 @@
+# AI舌下免疫療法の相談室
+
+> AI舌下免疫療法の相談室は、花粉症やダニのアレルギーで悩む人のために、舌下免疫療法の費用と続ける期間の見通しを整理する専門メディアです。この治療は保険診療で月々の負担は小さい一方、数年にわたって毎日薬を続けることが前提です。効果の感じ方には個人差があるため、このサイトは費用と続け方の条件だけを置きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/shita-meneki-total/
+- https://reiclam.github.io/factory-2/shita-meneki-total/tool/
+- https://reiclam.github.io/factory-2/shita-meneki-total/guide1/
+- https://reiclam.github.io/factory-2/shita-meneki-total/guide2/
+- https://reiclam.github.io/factory-2/shita-meneki-total/plans/
+- https://reiclam.github.io/factory-2/shita-meneki-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

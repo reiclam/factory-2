@@ -1,0 +1,16 @@
+# AIうさぎの総額室
+
+> AIうさぎの総額室は、静かで飼いやすそうという印象だけで迎えようとする人のために、ケージや牧草、室温管理、動物病院の費用まで含めた総額を示す専門メディアです。うさぎは暑さと寒さに弱く、エアコン代が通年でかかる点など、犬や猫と違う費用の形を正直に案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/usagi-total/
+- https://reiclam.github.io/factory-2/usagi-total/tool/
+- https://reiclam.github.io/factory-2/usagi-total/guide1/
+- https://reiclam.github.io/factory-2/usagi-total/guide2/
+- https://reiclam.github.io/factory-2/usagi-total/plans/
+- https://reiclam.github.io/factory-2/usagi-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

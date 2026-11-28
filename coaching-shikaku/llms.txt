@@ -1,0 +1,16 @@
+# AIコーチング資格の判断室
+
+> AIコーチング資格の判断室は、コーチングの資格を取るべきかを、目的別に判定する専門メディアです。コーチングは法律上の資格が必須の仕事ではなく、民間資格の種類も費用もさまざまです。高額な講座に申し込む前に、自分の目的に資格が必要か、必要ならどの段階の資格かを確かめるための案内をします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/coaching-shikaku/
+- https://reiclam.github.io/factory-2/coaching-shikaku/tool/
+- https://reiclam.github.io/factory-2/coaching-shikaku/guide1/
+- https://reiclam.github.io/factory-2/coaching-shikaku/guide2/
+- https://reiclam.github.io/factory-2/coaching-shikaku/plans/
+- https://reiclam.github.io/factory-2/coaching-shikaku/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

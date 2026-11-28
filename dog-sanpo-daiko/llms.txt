@@ -1,0 +1,16 @@
+# AI犬の散歩代行の相談室
+
+> AI犬の散歩代行の相談室は、仕事や体調で散歩の時間が取れない人のために、散歩代行とドッグウォーカーの料金体系、月額の総額、鍵の預け方や報告の仕組みまで整理する専門メディアです。家族や知人で回せる場合は頼まなくていい結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/dog-sanpo-daiko/
+- https://reiclam.github.io/factory-2/dog-sanpo-daiko/tool/
+- https://reiclam.github.io/factory-2/dog-sanpo-daiko/guide1/
+- https://reiclam.github.io/factory-2/dog-sanpo-daiko/guide2/
+- https://reiclam.github.io/factory-2/dog-sanpo-daiko/plans/
+- https://reiclam.github.io/factory-2/dog-sanpo-daiko/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

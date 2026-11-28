@@ -1,0 +1,16 @@
+# AIペット介護用品の相談室
+
+> AIペット介護用品の相談室は、介護そのものの相談ではなく、ハーネス型の歩行補助具、介護用マット、流動食の道具など「介護用品の総額」に絞った専門メディアです。今の体の状態に合わない用品を買いすぎないよう、段階ごとに必要な物だけを示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/pet-kaigo-youhin/
+- https://reiclam.github.io/factory-2/pet-kaigo-youhin/tool/
+- https://reiclam.github.io/factory-2/pet-kaigo-youhin/guide1/
+- https://reiclam.github.io/factory-2/pet-kaigo-youhin/guide2/
+- https://reiclam.github.io/factory-2/pet-kaigo-youhin/plans/
+- https://reiclam.github.io/factory-2/pet-kaigo-youhin/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

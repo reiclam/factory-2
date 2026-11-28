@@ -1,0 +1,16 @@
+# AIパソコン講座の相談室
+
+> AIパソコン講座の相談室は、事務職への転職や仕事の効率化のためにパソコンを学びたい人のために、必要な範囲に絞った講座の総額を比べる専門メディアです。無料で学べる範囲も先に示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/pc-koza-cost/
+- https://reiclam.github.io/factory-2/pc-koza-cost/tool/
+- https://reiclam.github.io/factory-2/pc-koza-cost/guide1/
+- https://reiclam.github.io/factory-2/pc-koza-cost/guide2/
+- https://reiclam.github.io/factory-2/pc-koza-cost/plans/
+- https://reiclam.github.io/factory-2/pc-koza-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

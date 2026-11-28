@@ -1,0 +1,16 @@
+# AI中学制服の相談室
+
+> AI中学制服の相談室は、制服本体だけでなく夏服・体操服・通学カバンまで含めた総額が案内だけでは読めず、買い替え時期も分からないと感じる人のために、中学校の制服にかかる費用を条件別に計算する専門メディアです。高い構成を勧めるのではなく、最小の始め方で足りる人にはその結論を、必要な人にだけ大きな構成の総額を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/chugaku-seifuku/
+- https://reiclam.github.io/factory-2/chugaku-seifuku/tool/
+- https://reiclam.github.io/factory-2/chugaku-seifuku/guide1/
+- https://reiclam.github.io/factory-2/chugaku-seifuku/guide2/
+- https://reiclam.github.io/factory-2/chugaku-seifuku/plans/
+- https://reiclam.github.io/factory-2/chugaku-seifuku/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

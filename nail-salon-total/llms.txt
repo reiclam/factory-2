@@ -1,0 +1,16 @@
+# AIネイルサロンの相談室
+
+> AIネイルサロンの相談室は、ジェルネイルを始めたい・続けたい人のために、デザインの種類と付け替え頻度から1年間の総額を計算する専門メディアです。1回の料金だけでなく、オフ代やケアを含めた年間合計で比べます。仕事の都合で続けられない時期がある人には、休む・自宅ケアに切り替える選択も案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/nail-salon-total/
+- https://reiclam.github.io/factory-2/nail-salon-total/tool/
+- https://reiclam.github.io/factory-2/nail-salon-total/guide1/
+- https://reiclam.github.io/factory-2/nail-salon-total/guide2/
+- https://reiclam.github.io/factory-2/nail-salon-total/plans/
+- https://reiclam.github.io/factory-2/nail-salon-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

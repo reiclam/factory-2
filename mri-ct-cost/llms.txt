@@ -1,0 +1,16 @@
+# AI画像検査費用の相談室
+
+> AI画像検査費用の相談室は、MRIやCT検査を勧められた人のために、保険診療の自己負担の目安と、2つの検査の使い分けを整理する専門メディアです。費用は機械の種類だけでなく、造影剤を使うかどうか、撮影する部位の数で動きます。紹介先の大きな病院で受ける場合の流れと、検査を急ぐべき症状との切り分けも含めて置きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/mri-ct-cost/
+- https://reiclam.github.io/factory-2/mri-ct-cost/tool/
+- https://reiclam.github.io/factory-2/mri-ct-cost/guide1/
+- https://reiclam.github.io/factory-2/mri-ct-cost/guide2/
+- https://reiclam.github.io/factory-2/mri-ct-cost/plans/
+- https://reiclam.github.io/factory-2/mri-ct-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

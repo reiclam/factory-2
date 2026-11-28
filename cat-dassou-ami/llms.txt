@@ -1,0 +1,16 @@
+# AI猫の脱走対策室
+
+> AI猫の脱走対策室は、網戸を破って猫が外に出た・出そうになった家庭のために、網戸の張り替え素材、窓のロック、玄関の二重扉代わりのゲートなど、場所ごとの対策を総額で示す専門メディアです。賃貸で工事できない場合の方法も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/cat-dassou-ami/
+- https://reiclam.github.io/factory-2/cat-dassou-ami/tool/
+- https://reiclam.github.io/factory-2/cat-dassou-ami/guide1/
+- https://reiclam.github.io/factory-2/cat-dassou-ami/guide2/
+- https://reiclam.github.io/factory-2/cat-dassou-ami/plans/
+- https://reiclam.github.io/factory-2/cat-dassou-ami/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

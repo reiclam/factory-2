@@ -1,0 +1,16 @@
+# AI産後ケアの相談室
+
+> AI産後ケアの相談室は、出産後の母親のために、産後ケア事業の使い方別の費用と、自治体の補助の仕組みを整理する専門メディアです。産後ケアは宿泊型・通所型・訪問型で費用の組み立てが違い、自治体の補助の有無で自己負担が大きく変わります。使える制度を知らずに民間の支援だけで乗り切ろうとする前に、公的な選択肢から置きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/sango-care-cost/
+- https://reiclam.github.io/factory-2/sango-care-cost/tool/
+- https://reiclam.github.io/factory-2/sango-care-cost/guide1/
+- https://reiclam.github.io/factory-2/sango-care-cost/guide2/
+- https://reiclam.github.io/factory-2/sango-care-cost/plans/
+- https://reiclam.github.io/factory-2/sango-care-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

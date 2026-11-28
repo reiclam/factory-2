@@ -1,0 +1,16 @@
+# AI子どもの検定の相談室
+
+> AI子どもの検定の相談室は、漢検・英検・数検の受験料と対策の総額について、案内に書かれた金額だけでは見えない追加費用まで含めて計算する専門メディアです。どの級を受けるべきか、対策まで含めていくらかかるかが見えないという悩みに、総額の計算と「まだ始めなくていい」という結論も含めて答えます。子ども本人の気持ちと家庭の予定に合わない場合は、申し込みを急がない判断を正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/kentei-kids-cost/
+- https://reiclam.github.io/factory-2/kentei-kids-cost/tool/
+- https://reiclam.github.io/factory-2/kentei-kids-cost/guide1/
+- https://reiclam.github.io/factory-2/kentei-kids-cost/guide2/
+- https://reiclam.github.io/factory-2/kentei-kids-cost/plans/
+- https://reiclam.github.io/factory-2/kentei-kids-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

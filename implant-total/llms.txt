@@ -1,0 +1,16 @@
+# AIインプラント総額の相談室
+
+> AIインプラント総額の相談室は、歯を失ったあとの選択肢としてインプラントを検討する人のために、1本あたりの総額の内訳を計算する専門メディアです。インプラントは「1本いくら」の見出しと実際の請求がずれやすく、検査、土台、手術、被せ物が別々に積み上がります。入れ歯やブリッジと比べる前に、まずインプラント単体の総額を正しく置きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/implant-total/
+- https://reiclam.github.io/factory-2/implant-total/tool/
+- https://reiclam.github.io/factory-2/implant-total/guide1/
+- https://reiclam.github.io/factory-2/implant-total/guide2/
+- https://reiclam.github.io/factory-2/implant-total/plans/
+- https://reiclam.github.io/factory-2/implant-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI幼児食の道具相談室
+
+> AI幼児食の道具相談室は、離乳食を終えて自分で食べ始めた子の食器や椅子に迷う家庭のために、道具の総額を食べ方の段階から計算する専門メディアです。食器中心の最小構成は13,500円が目安で、大人の食器で足りている家庭には「専用品は買わなくていい」という結論も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/youji-shoku/
+- https://reiclam.github.io/factory-2/youji-shoku/tool/
+- https://reiclam.github.io/factory-2/youji-shoku/guide1/
+- https://reiclam.github.io/factory-2/youji-shoku/guide2/
+- https://reiclam.github.io/factory-2/youji-shoku/plans/
+- https://reiclam.github.io/factory-2/youji-shoku/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

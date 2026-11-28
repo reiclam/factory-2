@@ -1,0 +1,16 @@
+# AI鍼灸とマッサージの相談室
+
+> AI鍼灸とマッサージの相談室は、慢性の痛みやこわばりで鍼灸やマッサージを考える人のために、費用の仕組みと保険の条件を整理する専門メディアです。はり・きゅうの保険は対象の疾患と医師の同意書が条件で、あん摩マッサージの保険はさらに条件が限られます。条件を知らないと、自費前提の料金表だけで比べることになります。効果を断定せず、費用と手続きの情報を置きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/shinkyu-massage-cost/
+- https://reiclam.github.io/factory-2/shinkyu-massage-cost/tool/
+- https://reiclam.github.io/factory-2/shinkyu-massage-cost/guide1/
+- https://reiclam.github.io/factory-2/shinkyu-massage-cost/guide2/
+- https://reiclam.github.io/factory-2/shinkyu-massage-cost/plans/
+- https://reiclam.github.io/factory-2/shinkyu-massage-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

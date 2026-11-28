@@ -1,0 +1,16 @@
+# AIまつげの相談室
+
+> AIまつげの相談室は、まつげエクステとまつげパーマのどちらにするか、続けるといくらかかるか迷う人のために、付け直し頻度まで含めた総額を比べる専門メディアです。本数の追加やオフ代で変わる会計を先に示し、自まつげの状態によってはどちらも休むべき時期があることも案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/matsuge-total/
+- https://reiclam.github.io/factory-2/matsuge-total/tool/
+- https://reiclam.github.io/factory-2/matsuge-total/guide1/
+- https://reiclam.github.io/factory-2/matsuge-total/guide2/
+- https://reiclam.github.io/factory-2/matsuge-total/plans/
+- https://reiclam.github.io/factory-2/matsuge-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI人間ドックの相談室
+
+> AI人間ドックの相談室は、人間ドックを受けようとする人のために、コースと追加項目の組み立て方と総額を計算する専門メディアです。人間ドックは全額自己負担が基本のため、追加項目の選び方で総額が大きく動きます。会社の補助や健保の助成で実質負担が変わる点も含め、不安ベースの全部入りから、年齢と病歴ベースの組み立てへ変える物差しを置きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/ningen-dock-total/
+- https://reiclam.github.io/factory-2/ningen-dock-total/tool/
+- https://reiclam.github.io/factory-2/ningen-dock-total/guide1/
+- https://reiclam.github.io/factory-2/ningen-dock-total/guide2/
+- https://reiclam.github.io/factory-2/ningen-dock-total/plans/
+- https://reiclam.github.io/factory-2/ningen-dock-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

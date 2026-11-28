@@ -1,0 +1,16 @@
+# AI白内障手術の相談室
+
+> AI白内障手術の相談室は、白内障の手術を勧められた人のために、レンズの種類ごとの自己負担と、手術を受ける時期の判断材料を整理する専門メディアです。白内障手術は保険診療が基本ですが、多焦点レンズを選ぶと選定療養として追加負担が生じ、総額の桁が変わります。見え方の希望と負担額を、混ぜずに分けて置きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/hakunaisho-cost/
+- https://reiclam.github.io/factory-2/hakunaisho-cost/tool/
+- https://reiclam.github.io/factory-2/hakunaisho-cost/guide1/
+- https://reiclam.github.io/factory-2/hakunaisho-cost/guide2/
+- https://reiclam.github.io/factory-2/hakunaisho-cost/plans/
+- https://reiclam.github.io/factory-2/hakunaisho-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

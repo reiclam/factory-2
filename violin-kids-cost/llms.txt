@@ -1,0 +1,16 @@
+# AIバイオリンの費用室
+
+> AIバイオリンの費用室は、月謝より楽器本体とサイズ替え、弓の張り替えなど維持費の総額が見えず始めにくいと感じる人のために、子どものバイオリン費にかかる費用を条件別に計算する専門メディアです。高い構成を勧めるのではなく、最小の始め方で足りる人にはその結論を、必要な人にだけ大きな構成の総額を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/violin-kids-cost/
+- https://reiclam.github.io/factory-2/violin-kids-cost/tool/
+- https://reiclam.github.io/factory-2/violin-kids-cost/guide1/
+- https://reiclam.github.io/factory-2/violin-kids-cost/guide2/
+- https://reiclam.github.io/factory-2/violin-kids-cost/plans/
+- https://reiclam.github.io/factory-2/violin-kids-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

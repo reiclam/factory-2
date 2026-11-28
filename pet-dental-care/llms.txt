@@ -1,0 +1,16 @@
+# AIペットのデンタルケア相談室
+
+> AIペットのデンタルケア相談室は、口臭が気になり始めた飼い主のために、歯ブラシやデンタルガムなどの毎日の用品と、動物病院での歯石除去の違いを総額で示す専門メディアです。麻酔が必要な処置の費用感も含め、毎日のケアでどこまで備えられるかを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/pet-dental-care/
+- https://reiclam.github.io/factory-2/pet-dental-care/tool/
+- https://reiclam.github.io/factory-2/pet-dental-care/guide1/
+- https://reiclam.github.io/factory-2/pet-dental-care/guide2/
+- https://reiclam.github.io/factory-2/pet-dental-care/plans/
+- https://reiclam.github.io/factory-2/pet-dental-care/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

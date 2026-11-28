@@ -1,0 +1,16 @@
+# AIペット医療費の備え室
+
+> AIペット医療費の備え室は、犬や猫と暮らす人のために、年齢で変わる医療費の目安をもとに、保険に入らず貯蓄で備える場合の毎月の積立額を計算する専門メディアです。ペット保険の商品比較はせず、貯蓄で備える方法に絞って案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/pet-iryouhi-sonae/
+- https://reiclam.github.io/factory-2/pet-iryouhi-sonae/tool/
+- https://reiclam.github.io/factory-2/pet-iryouhi-sonae/guide1/
+- https://reiclam.github.io/factory-2/pet-iryouhi-sonae/guide2/
+- https://reiclam.github.io/factory-2/pet-iryouhi-sonae/plans/
+- https://reiclam.github.io/factory-2/pet-iryouhi-sonae/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI腕時計の相談室
+
+> AI腕時計の相談室は、止まった腕時計や長く使った機械式時計の手入れに悩む人のために、電池交換・オーバーホール・買い替えの金額と時期を比べる専門メディアです。安い電池交換で済む場合と、内部の点検が必要な場合の見分けを示し、使わない時計には無理に費用をかけない結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/tokei-overhaul/
+- https://reiclam.github.io/factory-2/tokei-overhaul/tool/
+- https://reiclam.github.io/factory-2/tokei-overhaul/guide1/
+- https://reiclam.github.io/factory-2/tokei-overhaul/guide2/
+- https://reiclam.github.io/factory-2/tokei-overhaul/plans/
+- https://reiclam.github.io/factory-2/tokei-overhaul/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

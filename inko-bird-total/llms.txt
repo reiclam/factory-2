@@ -1,0 +1,16 @@
+# AIインコと小鳥の総額室
+
+> AIインコと小鳥の総額室は、手乗りで懐く鳥に惹かれた人のために、ケージ、止まり木、保温器具、鳥を診られる病院の確保まで含めた総額を示す専門メディアです。鳴き声の大きさや寿命の長さ、放鳥の時間など、金額以外の続ける条件も迎える前に確認できるよう案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/inko-bird-total/
+- https://reiclam.github.io/factory-2/inko-bird-total/tool/
+- https://reiclam.github.io/factory-2/inko-bird-total/guide1/
+- https://reiclam.github.io/factory-2/inko-bird-total/guide2/
+- https://reiclam.github.io/factory-2/inko-bird-total/plans/
+- https://reiclam.github.io/factory-2/inko-bird-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

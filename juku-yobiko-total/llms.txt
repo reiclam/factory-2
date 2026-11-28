@@ -1,0 +1,16 @@
+# AI受験塾の総額室
+
+> AI受験塾の総額室は、月謝だけが強調され、教材費・講習費・模試費を足した年間総額と、途中でやめた場合の扱いが見えないと感じる人のために、大学受験の塾・予備校費にかかる費用を条件別に計算する専門メディアです。高い構成を勧めるのではなく、最小の始め方で足りる人にはその結論を、必要な人にだけ大きな構成の総額を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-2/juku-yobiko-total/
+- https://reiclam.github.io/factory-2/juku-yobiko-total/tool/
+- https://reiclam.github.io/factory-2/juku-yobiko-total/guide1/
+- https://reiclam.github.io/factory-2/juku-yobiko-total/guide2/
+- https://reiclam.github.io/factory-2/juku-yobiko-total/plans/
+- https://reiclam.github.io/factory-2/juku-yobiko-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

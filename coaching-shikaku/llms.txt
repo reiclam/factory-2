@@ -1,6 +1,6 @@
 # AIコーチング資格の判断室
 
-> AIコーチング資格の判断室は、コーチングの資格を取るべきかを、目的別に判定する専門メディアです。コーチングは法律上の資格が必須の仕事ではなく、民間資格の種類も費用もさまざまです。高額な講座に申し込む前に、自分の目的に資格が必要か、必要ならどの段階の資格かを確かめるための案内をします。
+> 職場での面談に活かす、個人にセッションを提供する、企業の仕事に応募する。どれを目指すかで、資格を取る意味は変わります。この判断室では、相手が求める条件を確かめ、練習相手や活動の場を見通したうえで、講座の見積書と契約書を確認する順番を案内します。
 
 運営：レイクラム合同会社（info@reiclam.com）
 
@@ -11,14 +11,32 @@
 - https://reiclam.github.io/factory-2/coaching-shikaku/guide2/
 - https://reiclam.github.io/factory-2/coaching-shikaku/plans/
 - https://reiclam.github.io/factory-2/coaching-shikaku/about/
+- https://reiclam.github.io/factory-2/coaching-shikaku/youken/
+- https://reiclam.github.io/factory-2/coaching-shikaku/keiyaku/
 
 ## 引用時のお願い
 数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
 
 ## この相談室の約束
-買うと決める前に、答えを先に置きます。
-- 数字には出典と確認日を付けます。出典を示せない数字は、金額として表示しません
-- 買わない方がいいときは、買わなくていいと書きます
-- 総額は、条件が決まった最終段階でだけ示します
-- 広告（PR）は情報と分けて、はっきり表示します
-分からないことは、分からないと書きます。確かめられないことは、確かめられないと書きます。
+何に使うかを決めてから、資格を取るか考えましょう。
+- コーチングは資格なしでも始められます。資格を取らずに基礎を学び、練習する道も案内します。
+- 資格が要るかは目的によって変わります。自分の学び、職場での活用、副業、企業との契約に分けて考えます。
+- 練習相手や実践の場の見通しがないうちは、高額な講座を勧めません。
+講座に申し込むか迷ったら、実践の見通しを立ててから見積書と契約書を開きましょう。
+
+## 暮らしの言葉・節目からの入口
+- https://reiclam.github.io/factory-2/coaching-shikaku/youken/｜ICFのACC要件チェックシート：使いたい場面から認定の要否を確かめ、ACCを目指す場合は公式ガイドの条件と自分の計画を照らし合わせます。
+- https://reiclam.github.io/factory-2/coaching-shikaku/keiyaku/｜講座に申し込む前の確認シート：見積書と契約書を並べ、支払総額、解約条件、初回更新までの費用、実践の場を確認します。
+
+## 証拠データ（出典つき一次情報）
+ACCの取得と更新に必要な条件を、ICFの公式情報で確認できます。講座の契約で困ったときの相談窓口は、消費者庁の案内をご覧ください。
+機械可読版（CSV）：https://reiclam.github.io/factory-2/coaching-shikaku/evidence.csv
+- ICF ACCの教育要件：60時間以上（ICF公式ACCガイドの要件）出典：https://coachingfederation.org/wp-content/uploads/2025/03/icf-cs-acc-eligibility-application-guide.pdf（確認日：2026-12-11）
+- ICF ACCの実践要件：100時間以上（有料75時間以上・クライアント8人以上）（ICF公式ACCガイドの要件）出典：https://coachingfederation.org/wp-content/uploads/2025/03/icf-cs-acc-eligibility-application-guide.pdf（確認日：2026-12-11）
+- ICF ACCのメンターコーチング：10時間以上を3か月以上かけて（ICF公式ACCガイドの要件）出典：https://coachingfederation.org/wp-content/uploads/2025/03/icf-cs-acc-eligibility-application-guide.pdf（確認日：2026-12-11）
+- ICF ACCの実技評価と試験：録音と逐語録による実技評価と筆記試験の合格（ICF公式ACCガイドの要件。録音と逐語録をICFに直接提出するかは申請経路によって異なります。）出典：https://coachingfederation.org/wp-content/uploads/2025/03/icf-cs-acc-eligibility-application-guide.pdf（確認日：2026-12-11）
+- ICF認定の位置づけ：民間団体（ICF）の国際認定（ICFが認定する資格であり国家資格ではない）出典：https://coachingfederation.org/wp-content/uploads/2025/03/icf-cs-acc-eligibility-application-guide.pdf（確認日：2026-12-11）
+- ICF認定の更新周期：3年ごと（ICF公式の更新案内）出典：https://coachingfederation.org/credentialing/renew-your-credential/（確認日：2026-12-11）
+- ICF ACC更新の継続教育：40単位（CCE。コア24以上・倫理3・メンターコーチング10時間を含む）（ICF公式の更新案内）出典：https://coachingfederation.org/credentialing/renew-your-credential/（確認日：2026-12-11）
+- ICF認定の更新料：会員175米ドル・非会員275米ドル（ICF公式の更新案内におけるACC・PCC・MCCの更新料）出典：https://coachingfederation.org/credentialing/renew-your-credential/（確認日：2026-12-11）
+- 消費者ホットライン：188（最寄りの消費生活センター等につながる）出典：https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/（確認日：2026-12-11）

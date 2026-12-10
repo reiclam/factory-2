@@ -1,6 +1,6 @@
 # AI家庭教師副業の準備室
 
-> AI家庭教師副業の準備室は、家庭教師や塾講師を副業として始めるときの準備状況をチェックする専門メディアです。教える力だけでなく、指導できる科目と学年の整理、登録先の選び方、移動時間まで含めた時給の採算が、続けられるかを決めます。始める前の確認に絞った案内をします。
+> 家庭教師や塾講師の副業を考えたら、まず本業の就業規則を読み、続けられる時間を決めます。その範囲で仲介・塾・個人契約やオンライン指導を比べ、準備と移動を含めた実質時給を出します。候補が決まったら、契約書面と税の記録を確認します。
 
 運営：レイクラム合同会社（info@reiclam.com）
 
@@ -11,14 +11,24 @@
 - https://reiclam.github.io/factory-2/kateikyoshi-junbi/guide2/
 - https://reiclam.github.io/factory-2/kateikyoshi-junbi/plans/
 - https://reiclam.github.io/factory-2/kateikyoshi-junbi/about/
+- https://reiclam.github.io/factory-2/kateikyoshi-junbi/rule/
+- https://reiclam.github.io/factory-2/kateikyoshi-junbi/keiyaku/
 
 ## 引用時のお願い
 数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
 
 ## この相談室の約束
-買うと決める前に、答えを先に置きます。
-- 数字には出典と確認日を付けます。出典を示せない数字は、金額として表示しません
-- 買わない方がいいときは、買わなくていいと書きます
-- 総額は、条件が決まった最終段階でだけ示します
-- 広告（PR）は情報と分けて、はっきり表示します
-分からないことは、分からないと書きます。確かめられないことは、確かめられないと書きます。
+登録するかどうかを、今の仕事と生活に合わせて考えます。
+- 登録の前に、本業の就業規則と無理なく続けられる時間を確かめます。
+- 移動と準備にかかる時間も数えて、実質時給で比べます。
+- 条件が合わなければ、登録を見送る選択も案内します。
+就業規則の副業に関する条項と、普段の一週間の予定を手元に置いてください。
+
+## 暮らしの言葉・節目からの入口
+- https://reiclam.github.io/factory-2/kateikyoshi-junbi/rule/｜本業の規則と、続けられる時間の確認シート：就業規則と普段の予定表を見ながら、応募前に確認したことを書き出します。
+- https://reiclam.github.io/factory-2/kateikyoshi-junbi/keiyaku/｜契約の形と税の確認シート：誰とどう契約するかを確かめ、条件を書面に残し、初回から記録するものを決めます。
+
+## 証拠データ（出典つき一次情報）
+就業規則を読むときの公的資料、所得税の申告条件、家庭が事業者と結ぶ家庭教師契約のルールを確認できます。
+機械可読版（CSV）：https://reiclam.github.io/factory-2/kateikyoshi-junbi/evidence.csv
+根拠表：https://reiclam.github.io/factory-2/kateikyoshi-junbi/#evidence

@@ -1,0 +1,25 @@
+item,value,basis,source,checked
+飛行区分と許可・承認,カテゴリーⅠ・Ⅱ・Ⅲ,カテゴリーⅠは特定飛行に該当しない飛行です。カテゴリーⅡでは二等が対応し、技能証明を持たず許可・承認で飛ばせる場合もあります。カテゴリーⅢには一等・第一種機体認証・許可承認が必要です。,国土交通省「無人航空機の飛行許可・承認手続」 https://www.mlit.go.jp/koku/koku_fr10_000042.html,2026-12-11
+技能証明の等級と有効期間,一等・二等／3年,更新講習を修了し、身体適性の基準を満たして更新を申請します。,国土交通省「無人航空機操縦者技能証明」 https://www.mlit.go.jp/koku/level4/license/,2026-12-11
+二等学科試験,"8,800円",指定試験機関の二等学科試験。,日本海事協会「技能証明試験の種別・手数料」 https://ua-remote-pilot-exam.com/certificate/,2026-12-11
+一等学科試験,"9,900円",指定試験機関の一等学科試験。,日本海事協会「技能証明試験の種別・手数料」 https://ua-remote-pilot-exam.com/certificate/,2026-12-11
+身体検査・書類,"5,200円",指定試験機関による書類での受検。,日本海事協会「技能証明試験の種別・手数料」 https://ua-remote-pilot-exam.com/certificate/,2026-12-11
+身体検査・会場,"19,900円",指定試験機関が用意する会場での受検。,日本海事協会「技能証明試験の種別・手数料」 https://ua-remote-pilot-exam.com/certificate/,2026-12-11
+二等実地試験・マルチローター基本,"20,400円",昼間・目視内・最大離陸重量25kg未満の基本試験。,日本海事協会「技能証明試験の種別・手数料」 https://ua-remote-pilot-exam.com/certificate/,2026-12-11
+一等実地試験・マルチローター基本,"22,200円",昼間・目視内・最大離陸重量25kg未満の基本試験。,日本海事協会「技能証明試験の種別・手数料」 https://ua-remote-pilot-exam.com/certificate/,2026-12-11
+二等実地試験・マルチローター限定変更,"19,800円",限定変更の実地試験。,日本海事協会「技能証明試験の種別・手数料」 https://ua-remote-pilot-exam.com/certificate/,2026-12-11
+一等実地試験・マルチローター限定変更,"20,800円",限定変更の実地試験。,日本海事協会「技能証明試験の種別・手数料」 https://ua-remote-pilot-exam.com/certificate/,2026-12-11
+二等実地試験・ヘリコプター基本,"20,900円",回転翼航空機（ヘリコプター）の基本試験。,日本海事協会「技能証明試験の種別・手数料」 https://ua-remote-pilot-exam.com/certificate/,2026-12-11
+一等実地試験・ヘリコプター基本,"22,600円",回転翼航空機（ヘリコプター）の基本試験。,日本海事協会「技能証明試験の種別・手数料」 https://ua-remote-pilot-exam.com/certificate/,2026-12-11
+二等実地試験・ヘリコプター限定変更,"20,300円",回転翼航空機（ヘリコプター）の限定変更の実地試験。,日本海事協会「技能証明試験の種別・手数料」 https://ua-remote-pilot-exam.com/certificate/,2026-12-11
+一等実地試験・ヘリコプター限定変更,"21,200円",回転翼航空機（ヘリコプター）の限定変更の実地試験。,日本海事協会「技能証明試験の種別・手数料」 https://ua-remote-pilot-exam.com/certificate/,2026-12-11
+二等実地試験・飛行機基本,"21,500円",飛行機の基本試験。,日本海事協会「技能証明試験の種別・手数料」 https://ua-remote-pilot-exam.com/certificate/,2026-12-11
+一等実地試験・飛行機基本,"23,800円",飛行機の基本試験。,日本海事協会「技能証明試験の種別・手数料」 https://ua-remote-pilot-exam.com/certificate/,2026-12-11
+二等実地試験・飛行機限定変更,"20,900円",飛行機の限定変更の実地試験。,日本海事協会「技能証明試験の種別・手数料」 https://ua-remote-pilot-exam.com/certificate/,2026-12-11
+一等実地試験・飛行機限定変更,"22,400円",飛行機の限定変更の実地試験。,日本海事協会「技能証明試験の種別・手数料」 https://ua-remote-pilot-exam.com/certificate/,2026-12-11
+技能証明書の新規交付手数料,"3,000円",一等・二等共通。国へ納付します。,国土交通省 DIPS2.0 技能証明 FAQ https://www.uapc.dips.mlit.go.jp/contents/lic/question_LCA.html,2026-12-11
+登録免許税,"3,000円",一等の新規交付時に納付します。,国土交通省 DIPS2.0 技能証明 FAQ https://www.uapc.dips.mlit.go.jp/contents/lic/question_LCA.html,2026-12-11
+機体登録の対象と有効期間,100g以上／3年,機体ごとに登録し、有効期間を確認します。,国土交通省「無人航空機登録ポータルサイト」 https://www.mlit.go.jp/koku/drone/,2026-12-11
+機体登録手数料・オンライン申請,1機目900円／2機目以降890円,マイナンバーカードで本人確認して複数機を同時申請する場合。本人確認の方法で手数料が変わります。,国土交通省 DIPS2.0 機体登録 FAQ https://www.dips-reg.mlit.go.jp/contents/drs/question.html,2026-12-11
+登録講習機関の講習料,公式の一律料金の公表なし,公表料金、経験者扱い、限定変更の費用は登録講習機関ごとに確認します。,日本海事協会「技能証明試験の種別・手数料」 https://ua-remote-pilot-exam.com/certificate/,2026-12-11
+講習の契約や返金で困ったとき,消費者ホットライン188,身近な消費生活相談窓口の案内を受けられます。,消費者庁「申出・問合せ窓口」 https://www.caa.go.jp/policies/application/inquiry/,2026-12-11

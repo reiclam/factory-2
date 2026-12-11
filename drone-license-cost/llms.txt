@@ -1,6 +1,6 @@
 # AIドローン資格の相談室
 
-> AIドローン資格の相談室は、仕事でドローンを使いたい人のために、国家資格の講習費用と、資格が本当に必要な場面を比べる専門メディアです。趣味の飛行には資格が要らない場合も含めて案内します。
+> 空撮や点検を予定しているなら、まず飛行場所と飛ばし方を書き出しましょう。技能証明を取るか決める前に、必要な手続きと等級を確かめます。
 
 運営：レイクラム合同会社（info@reiclam.com）
 
@@ -11,14 +11,49 @@
 - https://reiclam.github.io/factory-2/drone-license-cost/guide2/
 - https://reiclam.github.io/factory-2/drone-license-cost/plans/
 - https://reiclam.github.io/factory-2/drone-license-cost/about/
+- https://reiclam.github.io/factory-2/drone-license-cost/youhi/
+- https://reiclam.github.io/factory-2/drone-license-cost/hikaku/
 
 ## 引用時のお願い
 数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
 
 ## この相談室の約束
-買うと決める前に、答えを先に置きます。
-- 数字には出典と確認日を付けます。出典を示せない数字は、金額として表示しません
-- 買わない方がいいときは、買わなくていいと書きます
-- 総額は、条件が決まった最終段階でだけ示します
-- 広告（PR）は情報と分けて、はっきり表示します
-分からないことは、分からないと書きます。確かめられないことは、確かめられないと書きます。
+飛ばし方を決めてから、技能証明が要るかを確かめます。
+- 飛行区分を確かめる
+- 技能証明の要否と等級を確かめる
+- 固定の手数料を確かめる
+- 同じ条件で講習料を比べる
+- 取得後の期限を控える
+飛行条件や必要な等級が決まるまで、講習の申し込みは急がなくて大丈夫です。
+
+## 暮らしの言葉・節目からの入口
+- https://reiclam.github.io/factory-2/drone-license-cost/youhi/｜飛行区分から資格の要否と等級を確かめる：飛ばす空域と方法を決め、特定飛行に当たるかを確認します。
+- https://reiclam.github.io/factory-2/drone-license-cost/hikaku/｜公的手数料と講習料を確かめる：試験と申請の手数料を確認し、講習料は候補機関の料金表で比較します。
+
+## 証拠データ（出典つき一次情報）
+公的な要件と手数料を確認できます。実地試験は機体の種類・等級・試験区分ごとに金額が変わり、登録講習機関の講習を修了した範囲では免除されます。
+機械可読版（CSV）：https://reiclam.github.io/factory-2/drone-license-cost/evidence.csv
+- 飛行区分と許可・承認：カテゴリーⅠ・Ⅱ・Ⅲ（カテゴリーⅠは特定飛行に該当しない飛行です。カテゴリーⅡでは二等が対応し、技能証明を持たず許可・承認で飛ばせる場合もあります。カテゴリーⅢには一等・第一種機体認証・許可承認が必要です。）出典：https://www.mlit.go.jp/koku/koku_fr10_000042.html（確認日：2026-12-11）
+- 技能証明の等級と有効期間：一等・二等／3年（更新講習を修了し、身体適性の基準を満たして更新を申請します。）出典：https://www.mlit.go.jp/koku/level4/license/（確認日：2026-12-11）
+- 二等学科試験：8,800円（指定試験機関の二等学科試験。）出典：https://ua-remote-pilot-exam.com/certificate/（確認日：2026-12-11）
+- 一等学科試験：9,900円（指定試験機関の一等学科試験。）出典：https://ua-remote-pilot-exam.com/certificate/（確認日：2026-12-11）
+- 身体検査・書類：5,200円（指定試験機関による書類での受検。）出典：https://ua-remote-pilot-exam.com/certificate/（確認日：2026-12-11）
+- 身体検査・会場：19,900円（指定試験機関が用意する会場での受検。）出典：https://ua-remote-pilot-exam.com/certificate/（確認日：2026-12-11）
+- 二等実地試験・マルチローター基本：20,400円（昼間・目視内・最大離陸重量25kg未満の基本試験。）出典：https://ua-remote-pilot-exam.com/certificate/（確認日：2026-12-11）
+- 一等実地試験・マルチローター基本：22,200円（昼間・目視内・最大離陸重量25kg未満の基本試験。）出典：https://ua-remote-pilot-exam.com/certificate/（確認日：2026-12-11）
+- 二等実地試験・マルチローター限定変更：19,800円（限定変更の実地試験。）出典：https://ua-remote-pilot-exam.com/certificate/（確認日：2026-12-11）
+- 一等実地試験・マルチローター限定変更：20,800円（限定変更の実地試験。）出典：https://ua-remote-pilot-exam.com/certificate/（確認日：2026-12-11）
+- 二等実地試験・ヘリコプター基本：20,900円（回転翼航空機（ヘリコプター）の基本試験。）出典：https://ua-remote-pilot-exam.com/certificate/（確認日：2026-12-11）
+- 一等実地試験・ヘリコプター基本：22,600円（回転翼航空機（ヘリコプター）の基本試験。）出典：https://ua-remote-pilot-exam.com/certificate/（確認日：2026-12-11）
+- 二等実地試験・ヘリコプター限定変更：20,300円（回転翼航空機（ヘリコプター）の限定変更の実地試験。）出典：https://ua-remote-pilot-exam.com/certificate/（確認日：2026-12-11）
+- 一等実地試験・ヘリコプター限定変更：21,200円（回転翼航空機（ヘリコプター）の限定変更の実地試験。）出典：https://ua-remote-pilot-exam.com/certificate/（確認日：2026-12-11）
+- 二等実地試験・飛行機基本：21,500円（飛行機の基本試験。）出典：https://ua-remote-pilot-exam.com/certificate/（確認日：2026-12-11）
+- 一等実地試験・飛行機基本：23,800円（飛行機の基本試験。）出典：https://ua-remote-pilot-exam.com/certificate/（確認日：2026-12-11）
+- 二等実地試験・飛行機限定変更：20,900円（飛行機の限定変更の実地試験。）出典：https://ua-remote-pilot-exam.com/certificate/（確認日：2026-12-11）
+- 一等実地試験・飛行機限定変更：22,400円（飛行機の限定変更の実地試験。）出典：https://ua-remote-pilot-exam.com/certificate/（確認日：2026-12-11）
+- 技能証明書の新規交付手数料：3,000円（一等・二等共通。国へ納付します。）出典：https://www.uapc.dips.mlit.go.jp/contents/lic/question_LCA.html（確認日：2026-12-11）
+- 登録免許税：3,000円（一等の新規交付時に納付します。）出典：https://www.uapc.dips.mlit.go.jp/contents/lic/question_LCA.html（確認日：2026-12-11）
+- 機体登録の対象と有効期間：100g以上／3年（機体ごとに登録し、有効期間を確認します。）出典：https://www.mlit.go.jp/koku/drone/（確認日：2026-12-11）
+- 機体登録手数料・オンライン申請：1機目900円／2機目以降890円（マイナンバーカードで本人確認して複数機を同時申請する場合。本人確認の方法で手数料が変わります。）出典：https://www.dips-reg.mlit.go.jp/contents/drs/question.html（確認日：2026-12-11）
+- 登録講習機関の講習料：公式の一律料金の公表なし（公表料金、経験者扱い、限定変更の費用は登録講習機関ごとに確認します。）出典：https://ua-remote-pilot-exam.com/certificate/（確認日：2026-12-11）
+- 講習の契約や返金で困ったとき：消費者ホットライン188（身近な消費生活相談窓口の案内を受けられます。）出典：https://www.caa.go.jp/policies/application/inquiry/（確認日：2026-12-11）

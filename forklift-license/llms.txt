@@ -1,6 +1,6 @@
 # AIフォークリフト資格の相談室
 
-> AIフォークリフト資格の相談室は、倉庫や工場の仕事のためにフォークリフトの資格を取りたい人のために、所持免許ごとの講習費用と日数を比べる専門メディアです。仕事が決まる前に取るべきかどうかも含めて案内します。
+> 配属や転職でフォークリフトに乗る予定がある人へ。使う機械の最大荷重を起点に、講習科目の免除、勤務先の費用負担、講習機関の選び方、修了後の準備を順に確認できます。
 
 運営：レイクラム合同会社（info@reiclam.com）
 
@@ -11,14 +11,34 @@
 - https://reiclam.github.io/factory-2/forklift-license/guide2/
 - https://reiclam.github.io/factory-2/forklift-license/plans/
 - https://reiclam.github.io/factory-2/forklift-license/about/
+- https://reiclam.github.io/factory-2/forklift-license/youhi/
+- https://reiclam.github.io/factory-2/forklift-license/hikaku/
 
 ## 引用時のお願い
 数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
 
 ## この相談室の約束
-買うと決める前に、答えを先に置きます。
-- 数字には出典と確認日を付けます。出典を示せない数字は、金額として表示しません
-- 買わない方がいいときは、買わなくていいと書きます
-- 総額は、条件が決まった最終段階でだけ示します
-- 広告（PR）は情報と分けて、はっきり表示します
-分からないことは、分からないと書きます。確かめられないことは、確かめられないと書きます。
+仕事で運転する予定を起点に、申し込む前の確認順を示します。
+- 運転の予定と最大荷重
+- 講習科目の免除
+- 勤務先の負担と受講扱い
+- 講習機関の比較
+- 修了後の準備
+運転の予定がないときは、配属や求人の条件が具体的になった時点で見直せます。
+
+## 暮らしの言葉・節目からの入口
+- https://reiclam.github.io/factory-2/forklift-license/youhi/｜フォークリフトの要否と1トンの境目：求人票や配属の予定と使用機種を手元に、どの準備が必要か確認します。
+- https://reiclam.github.io/factory-2/forklift-license/hikaku/｜フォークリフトの講習機関の比べ方：候補ごとに同じ項目を記入し、勤務先が指定する条件と照合します。
+
+## 証拠データ（出典つき一次情報）
+道路上の走行を除く業務について、最大荷重の区分と教育内容を公式資料で確認しました。
+機械可読版（CSV）：https://reiclam.github.io/factory-2/forklift-license/evidence.csv
+- 技能講習が必要となる区分：最大荷重1トン以上（労働安全衛生法第61条・同施行令第20条第11号。技能講習修了など法令で定める資格が必要です。）出典：https://jsite.mhlw.go.jp/okayama-roudoukyoku/hourei_seido_tetsuzuki/anzen_eisei/hourei_seido/shikaku/shikaku01.html（確認日：2026-12-11）
+- 特別教育の対象：最大荷重1トン未満（労働安全衛生法第59条第3項・労働安全衛生規則第36条第5号。事業者が対象業務に就く労働者に特別教育を行います。）出典：https://jsite.mhlw.go.jp/okayama-roudoukyoku/hourei_seido_tetsuzuki/anzen_eisei/hourei_seido/shikaku/shikaku01.html（確認日：2026-12-11）
+- 技能講習の学科：11時間（規程第2条。免除前の内訳は走行4時間・荷役4時間・力学2時間・関係法令1時間です。）出典：https://www.mhlw.go.jp/web/t_doc?dataId=74142000（確認日：2026-12-11）
+- 技能講習の実技：24時間（規程第2条。免除前の内訳は走行20時間・荷役4時間です。）出典：https://www.mhlw.go.jp/web/t_doc?dataId=74142000（確認日：2026-12-11）
+- 技能講習の免除と修了試験：所持免許や運転経験に応じて科目を免除（規程第3条で免除の条件と科目を定めています。第4条により、修了試験は学科と実技で行います。）出典：https://www.mhlw.go.jp/web/t_doc?dataId=74142000（確認日：2026-12-11）
+- 特別教育の時間：学科6時間以上・実技6時間以上（規程第7条の科目別最低時間の合計です。学科は走行2・荷役2・力学1・法令1時間、実技は走行4・荷役2時間です。）出典：https://www.mhlw.go.jp/web/t_doc?dataId=74085000&dataType=0（確認日：2026-12-11）
+- 運転業務の年齢制限：満18歳未満は就業制限の対象（18歳未満の労働者はフォークリフトの運転業務に就けません。受講できる年齢は教習機関に確認します。）出典：https://jsite.mhlw.go.jp/shiga-roudoukyoku/content/contents/001216790.pdf#page=25（確認日：2026-12-11）
+- 技能講習の受講料：登録教習機関ごとに確認（参照した公式規程・案内に全国一律の講習料の掲載はありません。労働局は日程、講習時間、受講料を登録教習機関に問い合わせるよう案内しています。）出典：https://jsite.mhlw.go.jp/shiga-roudoukyoku/content/contents/000997518.pdf（確認日：2026-12-11）
+- 個人で契約した講習の相談：消費者ホットライン188（契約や返金で困ったときに、身近な消費生活相談窓口の案内を受けられます。）出典：https://www.caa.go.jp/about_us/about/contact/（確認日：2026-12-11）

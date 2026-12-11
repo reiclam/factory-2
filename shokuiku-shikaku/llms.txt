@@ -1,6 +1,6 @@
 # AI民間資格の要否チェック室
 
-> AI民間資格の要否チェック室は、食生活アドバイザーをはじめとする暮らし系の民間資格を取るべきかをチェックする専門メディアです。民間資格は国家資格と違い、取ること自体が仕事に直結するとは限りません。趣味の学び直しとして価値がある場合と、費用だけが残る場合の分かれ目を、目的と活用の見通しから確認します。
+> 食生活アドバイザー®を例に、食や暮らしの民間資格を今取る意味があるか考えます。家庭で食の知識を使いたい場合と、仕事や活動で資格名を示したい場合では、最初に確かめることが違います。
 
 運営：レイクラム合同会社（info@reiclam.com）
 
@@ -11,14 +11,24 @@
 - https://reiclam.github.io/factory-2/shokuiku-shikaku/guide2/
 - https://reiclam.github.io/factory-2/shokuiku-shikaku/plans/
 - https://reiclam.github.io/factory-2/shokuiku-shikaku/about/
+- https://reiclam.github.io/factory-2/shokuiku-shikaku/youhi/
+- https://reiclam.github.io/factory-2/shokuiku-shikaku/dokugaku/
 
 ## 引用時のお願い
 数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
 
 ## この相談室の約束
-買うと決める前に、答えを先に置きます。
-- 数字には出典と確認日を付けます。出典を示せない数字は、金額として表示しません
-- 買わない方がいいときは、買わなくていいと書きます
-- 総額は、条件が決まった最終段階でだけ示します
-- 広告（PR）は情報と分けて、はっきり表示します
-分からないことは、分からないと書きます。確かめられないことは、確かめられないと書きます。
+資格を使う場面から、今受けるかを考えます。
+- 家庭での学び直し、仕事や活動の条件、自分で決めた検定の目標を分けて考えます。
+- 受験を見送る道と、公式教材で独学する道を案内します。
+- 受験するなら級の条件を確認し、講座を選ぶ場合は見積書と契約書を確認します。
+仕事で使うなら求人票や募集要項を、家庭で使うなら学んだことを試したい場面を手元に置きましょう。
+
+## 暮らしの言葉・節目からの入口
+- https://reiclam.github.io/factory-2/shokuiku-shikaku/youhi/｜民間資格の要否を判断するシート：目的、使う場面、相手の条件を書き出し、今受験するかを判断します。
+- https://reiclam.github.io/factory-2/shokuiku-shikaku/dokugaku/｜独学と講座の分け方・契約確認：公式教材で学習を試し、受験するなら級を選び、講座を使うなら契約条件を書面で確かめます。
+
+## 証拠データ（出典つき一次情報）
+受験条件と公式教材はFLAネットワーク®協会、契約制度と相談先は消費者庁の案内で確認できます。
+機械可読版（CSV）：https://reiclam.github.io/factory-2/shokuiku-shikaku/evidence.csv
+根拠表：https://reiclam.github.io/factory-2/shokuiku-shikaku/#evidence

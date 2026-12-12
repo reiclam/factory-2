@@ -1,6 +1,6 @@
 # AI家庭教師の費用室
 
-> AI家庭教師の費用室は、時給だけが示され、月額に直した総額と交通費・教材費・管理費の内訳が見えないと感じる人のために、家庭教師の費用にかかる費用を条件別に計算する専門メディアです。高い構成を勧めるのではなく、最小の始め方で足りる人にはその結論を、必要な人にだけ大きな構成の総額を示します。
+> 塾で伸び悩み、家庭教師の見積もりを取り始めた保護者向けの相談室です。家計の物差し、費用の内訳、教材と回数の絞り方、解約条件の順に確認できます。
 
 運営：レイクラム合同会社（info@reiclam.com）
 
@@ -11,14 +11,31 @@
 - https://reiclam.github.io/factory-2/katei-kyoshi-cost/guide2/
 - https://reiclam.github.io/factory-2/katei-kyoshi-cost/plans/
 - https://reiclam.github.io/factory-2/katei-kyoshi-cost/about/
+- https://reiclam.github.io/factory-2/katei-kyoshi-cost/uchiwake/
+- https://reiclam.github.io/factory-2/katei-kyoshi-cost/kaiyaku/
 
 ## 引用時のお願い
 数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
 
 ## この相談室の約束
-買うと決める前に、答えを先に置きます。
-- 数字には出典と確認日を付けます。出典を示せない数字は、金額として表示しません
-- 買わない方がいいときは、買わなくていいと書きます
-- 総額は、条件が決まった最終段階でだけ示します
-- 広告（PR）は情報と分けて、はっきり表示します
-分からないことは、分からないと書きます。確かめられないことは、確かめられないと書きます。
+見積書と契約書で、必要な分だけ申し込める条件をそろえます。
+- 公立・私立中学校の補助学習費を、家計全体の物差しとして見ます。
+- 指導料、交通費、教材費、入会金・管理費を分けて見積もります。
+- 学校教材と週1回で足りるかを確かめ、追加する項目を選びます。
+- 対象条件、解約の連絡方法、返金の扱いを契約書面で確認します。
+候補の見積書と学校の教材を手元に置くと、必要な項目を確認できます。
+
+## 暮らしの言葉・節目からの入口
+- https://reiclam.github.io/factory-2/katei-kyoshi-cost/uchiwake/｜費用の内訳と絞り方：見積書の項目を、初回だけ・毎月・利用したときの支払いに分けます。
+- https://reiclam.github.io/factory-2/katei-kyoshi-cost/kaiyaku/｜申込前に見る解約条件：契約期間と支払総額を確認し、やめるときの連絡・精算方法を契約書面で読みます。
+
+## 証拠データ（出典つき一次情報）
+補助学習費には家庭内学習費、通信教育・家庭教師費、学習塾費などが含まれます。契約の条件は消費者庁の家庭教師区分を参照しています。
+機械可読版（CSV）：https://reiclam.github.io/factory-2/katei-kyoshi-cost/evidence.csv
+- 公立中学校の補助学習費：303,136円／年（子ども1人当たりの平均。塾なども含む年間の実支出です。）出典：https://www.mext.go.jp/content/20260327-mxt_chousa01-000048552_11.pdf#page=17（確認日：2026-12-12）
+- 私立中学校の補助学習費：262,322円／年（子ども1人当たりの平均。塾なども含む年間の実支出です。）出典：https://www.mext.go.jp/content/20260327-mxt_chousa01-000048552_11.pdf#page=17（確認日：2026-12-12）
+- 家庭教師区分の対象条件：2か月超かつ5万円超（対象となる補習・受験指導について、期間と契約で支払う総額を照合します。）出典：https://www.no-trouble.caa.go.jp/qa/continuousservices.html（確認日：2026-12-12）
+- クーリング・オフ：法定書面を受け取った日を含めて8日以内（事業者へ書面または電磁的記録で通知します。）出典：https://www.no-trouble.caa.go.jp/what/continuousservices/（確認日：2026-12-12）
+- 中途解約の上限（指導開始前）：2万円（特定継続的役務提供に当たる家庭教師契約の上限です。）出典：https://www.no-trouble.caa.go.jp/what/continuousservices/（確認日：2026-12-12）
+- 中途解約の上限（指導開始後）：提供済みの指導の対価＋5万円と1か月分の授業料相当額のうち低い額（提供済みの対価に、低い方の額を加えて上限を確認します。）出典：https://www.no-trouble.caa.go.jp/what/continuousservices/（確認日：2026-12-12）
+- 消費者ホットライン：188（身近な消費生活相談窓口の案内を受けられます。）出典：https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/（確認日：2026-12-12）

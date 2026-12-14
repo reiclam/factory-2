@@ -1,6 +1,6 @@
 # AI Webデザインスクールの相談室
 
-> AI Webデザインスクールの相談室は、デザイン職への転職や副業のためにWebデザインを学びたい人のために、受講料と制作ソフト・パソコンを含めた総額を比べる専門メディアです。独学で足りる範囲も示します。
+> 応募したい求人から学ぶ範囲を絞り、受講料の外にある費用を洗い出します。手持ちのパソコンで体験版を試したら、独学と給付対象講座でどこまで足りるかを見て、契約前に解約条件を読みます。
 
 運営：レイクラム合同会社（info@reiclam.com）
 
@@ -11,14 +11,30 @@
 - https://reiclam.github.io/factory-2/webdesign-school-cost/guide2/
 - https://reiclam.github.io/factory-2/webdesign-school-cost/plans/
 - https://reiclam.github.io/factory-2/webdesign-school-cost/about/
+- https://reiclam.github.io/factory-2/webdesign-school-cost/uchiwake/
+- https://reiclam.github.io/factory-2/webdesign-school-cost/keiyaku/
 
 ## 引用時のお願い
 数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
 
 ## この相談室の約束
-買うと決める前に、答えを先に置きます。
-- 数字には出典と確認日を付けます。出典を示せない数字は、金額として表示しません
-- 買わない方がいいときは、買わなくていいと書きます
-- 総額は、条件が決まった最終段階でだけ示します
-- 広告（PR）は情報と分けて、はっきり表示します
-分からないことは、分からないと書きます。確かめられないことは、確かめられないと書きます。
+払う前に、費用と契約条件を確かめられます。
+- 料金例には公式の出典と確認日を付けます。
+- 今の機材や独学で続けられる場合も示します。
+- 給付と解約は、ご自身の講座・契約で確かめる項目を示します。
+料金例の契約条件もあわせてお読みください。
+
+## 暮らしの言葉・節目からの入口
+- https://reiclam.github.io/factory-2/webdesign-school-cost/uchiwake/｜受講料の外にある費用の内訳：受講中と修了後に分けて、ソフト・パソコン・素材の支払いを書き出します。
+- https://reiclam.github.io/factory-2/webdesign-school-cost/keiyaku/｜解約と教育訓練給付を契約前に確かめる：指定講座・自分の支給資格・支払時期を確認し、解約と返金の条件を書面で読みます。
+
+## 証拠データ（出典つき一次情報）
+制作ソフトとスクールの掲載料金、給付の支給条件、契約前に参照する公的な案内をまとめました。
+機械可読版（CSV）：https://reiclam.github.io/factory-2/webdesign-school-cost/evidence.csv
+- Adobe Photoshop 個人向け単体プラン：3,280円/月（税込）（年間契約の月払い。修了後に自分で契約する場合の掲載例。）出典：https://www.adobe.com/jp/products/photoshop/plans.html（確認日：2026-12-14）
+- デジタルハリウッド Webデザイナー専攻：572,000円（税込）（公式に掲載された入学金・受講料・設備費の合算。手持ち機材で受講できるか、指定ソフトの利用料が別途かは見積もりで確認。）出典：https://school.dhw.co.jp/course/web/（確認日：2026-12-14）
+- 専門実践教育訓練給付金の基本給付：50％・年間上限40万円（指定講座の教育訓練経費が基準。雇用保険の加入期間などの支給要件を受講前に確認する。）出典：https://www.hellowork.mhlw.go.jp/insurance/insurance_education.html（確認日：2026-12-14）
+- 専門実践教育訓練給付金の資格取得等による追加給付：合計70％・年間上限56万円（講座の目標資格取得等と修了後の雇用等の要件を満たす場合。）出典：https://www.hellowork.mhlw.go.jp/insurance/insurance_education.html（確認日：2026-12-14）
+- 専門実践教育訓練給付金の賃金上昇による追加給付：合計80％・年間上限64万円（2024年10月1日以降に受講開始。資格取得等による追加給付の要件を満たし、修了後の賃金が受講開始前から5％以上上昇した場合。）出典：https://www.hellowork.mhlw.go.jp/insurance/insurance_education.html（確認日：2026-12-14）
+- 特定商取引法の特定継続的役務提供：指定役務に学習塾・パソコン教室など（Webデザイン講座という名称だけで適用は決まらない。役務内容・期間・契約金額など個別の契約条件に沿って確認する。）出典：https://www.no-trouble.caa.go.jp/what/continuousservices/（確認日：2026-12-14）
+- 消費者ホットライン：188（身近な消費生活センターや消費生活相談窓口につながる。解約や返金の条件に疑問があるときの相談先。）出典：https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/（確認日：2026-12-14）

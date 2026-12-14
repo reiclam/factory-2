@@ -1,6 +1,6 @@
 # AIヨガ資格の総額室
 
-> AIヨガ資格の総額室は、ヨガやピラティスのインストラクター資格を取るときの費用を、資格の種類別に計算する専門メディアです。国際的な認定資格から短期の民間資格まで、費用も指導できる場の広さも大きく異なります。資格を取ることが目的化しやすく、「取った後に教える場があるか」まで含めて判断するための案内をします。
+> まず応募したいスタジオや施設に、必要な資格と指導経験を聞きます。次に候補の資格を選び、養成講座の受講料、登録と維持の費用、道具や保険を分けて見積もります。教える場の見通しが立たない間は申込みを見送り、候補が決まったら解約・退会の条件を契約前に読みましょう。
 
 運営：レイクラム合同会社（info@reiclam.com）
 
@@ -11,14 +11,31 @@
 - https://reiclam.github.io/factory-2/yoga-shikaku/guide2/
 - https://reiclam.github.io/factory-2/yoga-shikaku/plans/
 - https://reiclam.github.io/factory-2/yoga-shikaku/about/
+- https://reiclam.github.io/factory-2/yoga-shikaku/uchiwake/
+- https://reiclam.github.io/factory-2/yoga-shikaku/keiyaku/
 
 ## 引用時のお願い
 数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
 
 ## この相談室の約束
-買うと決める前に、答えを先に置きます。
-- 数字には出典と確認日を付けます。出典を示せない数字は、金額として表示しません
-- 買わない方がいいときは、買わなくていいと書きます
-- 総額は、条件が決まった最終段階でだけ示します
-- 広告（PR）は情報と分けて、はっきり表示します
-分からないことは、分からないと書きます。確かめられないことは、確かめられないと書きます。
+教える場から逆算して、申し込む前に費用と契約を確かめます。
+- 応募先に必要な資格を聞く順番を示します。
+- 公式情報をもとに、受講料と登録・維持費を分けます。
+- 道具・保険と解約条件まで契約前に確かめられるようにします。
+教える場の見通しが立たない間は、申込みを見送れます。
+
+## 暮らしの言葉・節目からの入口
+- https://reiclam.github.io/factory-2/yoga-shikaku/uchiwake/｜ヨガ資格の受講料以外にかかる費用：講座、登録と維持、指導の準備に分け、支払先と支払時期を書き出します。
+- https://reiclam.github.io/factory-2/yoga-shikaku/keiyaku/｜ヨガ資格講座の解約・退会条件を契約前に読む：希望するコースの受講規約で、欠席・振替・解約・返金の期限と連絡先を控えます。
+
+## 証拠データ（出典つき一次情報）
+養成講座の受講料とYoga Allianceへの支払いを分けて掲載します。各行の公式資料と確認日から条件をたどれます。
+機械可読版（CSV）：https://reiclam.github.io/factory-2/yoga-shikaku/evidence.csv
+- RYTの通常申請料：50米ドル（Yoga Allianceに初回申請時に支払う費用。）出典：https://yogaalliance.org/wp-content/uploads/2025/05/Guide-to-RYT-Application-Process_NB22my-.pdf#page=6（確認日：2026-12-14）
+- RYTの年会費：65米ドル／年（登録を維持する際の年会費。）出典：https://yogaalliance.org/wp-content/uploads/2025/05/Guide-to-RYT-Application-Process_NB22my-.pdf#page=6（確認日：2026-12-14）
+- RYT通常申請の初年度計：115米ドル（通常申請料と初年度年会費の合計。養成講座の受講料は別。）出典：https://yogaalliance.org/wp-content/uploads/2025/05/Guide-to-RYT-Application-Process_NB22my-.pdf#page=6（確認日：2026-12-14）
+- RYTの継続教育（現行ガイド）：3年ごとに計75時間（指導45時間と研修30時間。移行対象者は制度変更案内も確認。）出典：https://yogaalliance.org/wp-content/uploads/2025/05/Guide-to-RYT-Application-Process_NB22my-.pdf#page=13（確認日：2026-12-14）
+- RYT制度の移行：2027年1月から変更予定（新規申請や更新前に、登録状況に応じた移行条件を公式案内で確認する。）出典：https://yogaalliance.org/credential-path/（確認日：2026-12-14）
+- ヨガスタジオKoikiのRYT200養成講座：450,000円（税込）（2026年第7期の受講料。参考書は別途購入。申込む期の見積書を確認する。）出典：https://yoga-koiki.com/ryt200/（確認日：2026-12-14）
+- 特定継続的役務提供の指定役務：7役務（ヨガ資格講座は指定一覧の対象外。個別の解約・退会条件は契約前に各校の規約を確認する。）出典：https://www.no-trouble.caa.go.jp/what/continuousservices/index.html（確認日：2026-12-14）
+- 消費者ホットライン：188（契約や返金の相談先に迷う場合、最寄りの消費生活相談窓口につながる。）出典：https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/（確認日：2026-12-14）

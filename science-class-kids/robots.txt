@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://reiclam.github.io/factory-2/science-class-kids/sitemap.xml

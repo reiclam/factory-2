@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://reiclam.github.io/factory-2/writer-fukugyo-start/sitemap.xml

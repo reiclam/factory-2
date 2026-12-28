@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://reiclam.github.io/factory-2/pet-dental-care/sitemap.xml
